@@ -1,0 +1,148 @@
+{
+ "knob": "lr",
+ "value": "lr",
+ "label": "learning rate",
+ "baseline": "False",
+ "baseline_label": "the default setting",
+ "rows": [
+  "runs/index_rows.jsonl",
+  "runs/new.jsonl"
+ ],
+ "fix": {
+  "data": [
+   "fineweb_v1024"
+  ],
+  "seq": [
+   64
+  ],
+  "layers": [
+   2
+  ],
+  "steps": [
+   100
+  ],
+  "sched": [
+   "cos"
+  ],
+  "qk_norm": [
+   1
+  ],
+  "eval_tokens": [
+   16384
+  ],
+  "warmup": [
+   0.05
+  ],
+  "warmup_steps": [
+   -1
+  ],
+  "init_std": [
+   0.02
+  ],
+  "emb_lr": [
+   null
+  ],
+  "head_lr": [
+   null
+  ],
+  "seq_start": [
+   0
+  ],
+  "momentum": [
+   0.95
+  ],
+  "wd": [
+   0.0
+  ],
+  "muon_mult": [
+   1.0
+  ],
+  "ff_mult": [
+   2.6666666666666665
+  ],
+  "autocast": [
+   "none"
+  ],
+  "muon_scale": [
+   "max"
+  ]
+ },
+ "family_free": [],
+ "controls": [],
+ "min_values": 4,
+ "values": [],
+ "axis": "batch",
+ "rules": {
+  "group_free": [],
+  "anchor": {
+   "batch": 8
+  },
+  "list": [
+   {
+    "name": "linear",
+    "cite": "Goyal et al. 2017",
+    "arxiv": "1706.02677",
+    "ref": "Goyal, P., Doll\u00e1r, P., Girshick, R., Noordhuis, P., Wesolowski, L., Kyrola, A., Tulloch, A., Jia, Y., and He, K. Accurate, large minibatch SGD: Training ImageNet in 1 hour. arXiv:1706.02677, 2017.",
+    "about": "double the batch, double the learning rate (SGD)",
+    "predict": "A*x/x0"
+   },
+   {
+    "name": "square root",
+    "cite": "Malladi et al. 2022",
+    "arxiv": "2205.10287",
+    "ref": "Malladi, S., Lyu, K., Panigrahi, A., and Arora, S. On the SDEs and scaling rules for adaptive gradient algorithms. NeurIPS 2022. arXiv:2205.10287.",
+    "about": "double the batch, raise the learning rate 1.41x (Adam)",
+    "predict": "A*(x/x0)**0.5"
+   },
+   {
+    "name": "no change",
+    "cite": "Shulgin et al. 2026",
+    "arxiv": "2603.15958",
+    "ref": "Shulgin, E., von R\u00fctte, D., Zhang, T., Ajroldi, N., Sch\u00f6lkopf, B., and Orvieto, A. Deriving hyperparameter scaling laws via modern optimization theory. arXiv:2603.15958, 2026.",
+    "about": "theory covering Muon with fixed momentum: at a fixed step count the best learning rate does not depend on batch",
+    "predict": "A"
+   },
+   {
+    "name": "token horizon",
+    "cite": "Bjorck et al. 2024",
+    "arxiv": "2409.19913",
+    "ref": "Bjorck, J., Benhaim, A., Chaudhary, V., Wei, F., and Song, X. Scaling optimal LR across token horizons. ICLR 2025. arXiv:2409.19913.",
+    "about": "best learning rate falls as tokens^-0.32 (Adam); at fixed steps more batch means more tokens, so batch^-0.32",
+    "predict": "A*(x/x0)**-0.32"
+   },
+   {
+    "name": "tuned-momentum theory",
+    "cite": "Shulgin et al. 2026",
+    "arxiv": "2603.15958",
+    "ref": "Shulgin, E., von R\u00fctte, D., Zhang, T., Ajroldi, N., Sch\u00f6lkopf, B., and Orvieto, A. Deriving hyperparameter scaling laws via modern optimization theory. arXiv:2603.15958, 2026.",
+    "about": "the same theory with momentum tuned: lr \u221d b T^-3/4, which at a fixed step count is batch^0.25",
+    "predict": "A*(x/x0)**0.25"
+   }
+  ]
+ },
+ "figure1": {
+  "layout": "sweeps+best-vs-axis",
+  "legend_out": true
+ },
+ "paper": {
+  "title": "Doubling the Batch Raises Muon's Best Learning Rate Only 1.2-1.5x",
+  "finding": "When you double the batch under Muon, the best learning rate should rise by far less than double: about 1.2x if the step count stays the same and about 1.5x if the token budget stays the same.",
+  "who": "anyone who changes the batch of a small Muon run and needs a new learning rate without a fresh sweep.",
+  "closest": {
+   "cite": "Shulgin et al.",
+   "year": "2026",
+   "arxiv": "2603.15958",
+   "ref": "Shulgin, E., von R\u00fctte, D., Zhang, T., Ajroldi, N., Sch\u00f6lkopf, B., and Orvieto, A. Deriving hyperparameter scaling laws via modern optimization theory. arXiv:2603.15958, 2026.",
+   "title": "Deriving hyperparameter scaling laws via modern optimization theory",
+   "what": "theory for optimizers built on a linear minimization oracle, which covers Muon, predicting how the best learning rate moves with batch and step count, without a Muon experiment",
+   "gap": "the batch exponent of the best Muon learning rate measured per width, at fixed steps and at fixed tokens"
+  },
+  "fig2_takeaway": "At a fixed step count, a batch^0.25-0.27 rule stays within 0.008 loss of the best on average; the linear and token-horizon rules cost 0.064-0.068.",
+  "claims": [
+   "**The linear rule is wrong under Muon.** Doubling the learning rate with the batch costs 0.064 loss on average at a fixed step count and 0.113 at a fixed token budget (Sections 3.1 and 3.2).",
+   "**At a fixed step count the best learning rate grows as batch^0.27**, 1.21x per doubling. The theory's fixed-momentum rule (no change) costs 2.5x the loss of a fitted rule; its tuned-momentum rule, which here reads batch^0.25, ties it (Section 3.1).",
+   "**At a fixed token budget it grows as batch^0.61**, 1.53x per doubling. The square-root rule, which is also what the fixed-momentum theory predicts here, ties the fitted rule (Section 3.2).",
+   "**Both exponents shrink as the model gets wider.** At a fixed token budget the exponent falls from 0.71 at width 32 to 0.38 at width 256 (Section 3.3)."
+  ]
+ }
+}

@@ -1,0 +1,6483 @@
+{
+ "axis": "batch",
+ "slope": 0.26988292461536983,
+ "slope_se": 0.023266103517907515,
+ "n_fit": 36,
+ "groups": [
+  {
+   "key": {
+    "accum": 1,
+    "autocast": "none",
+    "contig": 0,
+    "d": 128,
+    "data": "fineweb_v1024",
+    "decay": 0.2,
+    "decay_shape": "linear",
+    "emb_lr": null,
+    "eval_seq": 0,
+    "eval_tokens": 16384,
+    "facts": 0,
+    "facts_end": 1.0,
+    "facts_kmax": 16,
+    "facts_per_bin": 64,
+    "facts_start": 0.0,
+    "ff_mult": 2.6666666666666665,
+    "head_lr": null,
+    "heads": 2,
+    "init_std": 0.02,
+    "layers": 2,
+    "min_lr_frac": 0.0,
+    "mom_warmup": 0.0,
+    "momentum": 0.95,
+    "muon_batch": 0,
+    "muon_mult": 1.0,
+    "muon_scale": "max",
+    "nesterov": 1,
+    "norm_lr": null,
+    "pad_vocab": 0,
+    "qk_norm": 1,
+    "repeat_shift": 0,
+    "res_alpha": 0.0,
+    "sched": "cos",
+    "seq": 64,
+    "seq_cycles": 8,
+    "seq_ramp": "geo",
+    "seq_start": 0,
+    "seq_warm": 0.0,
+    "skip_batches": 0,
+    "steps": 100,
+    "unigram_logit": 0,
+    "unique_offset": 0,
+    "unique_tokens": 0,
+    "warmup": 0.05,
+    "warmup_on": "all",
+    "warmup_steps": -1,
+    "wd": 0.0,
+    "zloss": 0.0
+   },
+   "anchor_x": 8,
+   "anchor_best": 0.009716083117267686,
+   "sweeps": [
+    {
+     "x": 2,
+     "best": 0.005584611791848323,
+     "edge": null,
+     "params": 664448,
+     "tokens": 12800,
+     "loss_min": 5.91735,
+     "held_out": false,
+     "key": {
+      "accum": 1,
+      "autocast": "none",
+      "batch": 2,
+      "contig": 0,
+      "d": 128,
+      "data": "fineweb_v1024",
+      "decay": 0.2,
+      "decay_shape": "linear",
+      "emb_lr": null,
+      "eval_seq": 0,
+      "eval_tokens": 16384,
+      "facts": 0,
+      "facts_end": 1.0,
+      "facts_kmax": 16,
+      "facts_per_bin": 64,
+      "facts_start": 0.0,
+      "ff_mult": 2.6666666666666665,
+      "head_lr": null,
+      "heads": 2,
+      "init_std": 0.02,
+      "layers": 2,
+      "min_lr_frac": 0.0,
+      "mom_warmup": 0.0,
+      "momentum": 0.95,
+      "muon_batch": 0,
+      "muon_mult": 1.0,
+      "muon_scale": "max",
+      "nesterov": 1,
+      "norm_lr": null,
+      "pad_vocab": 0,
+      "qk_norm": 1,
+      "repeat_shift": 0,
+      "res_alpha": 0.0,
+      "sched": "cos",
+      "seq": 64,
+      "seq_cycles": 8,
+      "seq_ramp": "geo",
+      "seq_start": 0,
+      "seq_warm": 0.0,
+      "skip_batches": 0,
+      "steps": 100,
+      "unigram_logit": 0,
+      "unique_offset": 0,
+      "unique_tokens": 0,
+      "warmup": 0.05,
+      "warmup_on": "all",
+      "warmup_steps": -1,
+      "wd": 0.0,
+      "zloss": 0.0
+     },
+     "curve": [
+      [
+       0.001,
+       6.13713
+      ],
+      [
+       0.00196,
+       6.06257
+      ],
+      [
+       0.0038416,
+       5.95795
+      ],
+      [
+       0.00537824,
+       5.91735
+      ],
+      [
+       0.00752954,
+       5.9431
+      ],
+      [
+       0.01054135,
+       5.94299
+      ],
+      [
+       0.01475789,
+       6.02397
+      ],
+      [
+       0.02892547,
+       6.11948
+      ],
+      [
+       0.05669391,
+       6.14505
+      ],
+      [
+       0.11112007,
+       6.15246
+      ],
+      [
+       0.21779533,
+       6.19137
+      ],
+      [
+       0.42687885,
+       6.22505
+      ],
+      [
+       0.83668255,
+       6.31167
+      ],
+      [
+       1.63989781,
+       6.82022
+      ],
+      [
+       2.29585693,
+       14.63374
+      ],
+      [
+       3.2141997,
+       30.53851
+      ]
+     ]
+    },
+    {
+     "x": 4,
+     "best": 0.00822775368730855,
+     "edge": null,
+     "params": 664448,
+     "tokens": 25600,
+     "loss_min": 5.592,
+     "held_out": false,
+     "key": {
+      "accum": 1,
+      "autocast": "none",
+      "batch": 4,
+      "contig": 0,
+      "d": 128,
+      "data": "fineweb_v1024",
+      "decay": 0.2,
+      "decay_shape": "linear",
+      "emb_lr": null,
+      "eval_seq": 0,
+      "eval_tokens": 16384,
+      "facts": 0,
+      "facts_end": 1.0,
+      "facts_kmax": 16,
+      "facts_per_bin": 64,
+      "facts_start": 0.0,
+      "ff_mult": 2.6666666666666665,
+      "head_lr": null,
+      "heads": 2,
+      "init_std": 0.02,
+      "layers": 2,
+      "min_lr_frac": 0.0,
+      "mom_warmup": 0.0,
+      "momentum": 0.95,
+      "muon_batch": 0,
+      "muon_mult": 1.0,
+      "muon_scale": "max",
+      "nesterov": 1,
+      "norm_lr": null,
+      "pad_vocab": 0,
+      "qk_norm": 1,
+      "repeat_shift": 0,
+      "res_alpha": 0.0,
+      "sched": "cos",
+      "seq": 64,
+      "seq_cycles": 8,
+      "seq_ramp": "geo",
+      "seq_start": 0,
+      "seq_warm": 0.0,
+      "skip_batches": 0,
+      "steps": 100,
+      "unigram_logit": 0,
+      "unique_offset": 0,
+      "unique_tokens": 0,
+      "warmup": 0.05,
+      "warmup_on": "all",
+      "warmup_steps": -1,
+      "wd": 0.0,
+      "zloss": 0.0
+     },
+     "curve": [
+      [
+       0.001,
+       6.07222
+      ],
+      [
+       0.00196,
+       5.91591
+      ],
+      [
+       0.0038416,
+       5.69792
+      ],
+      [
+       0.00537824,
+       5.61819
+      ],
+      [
+       0.00752954,
+       5.592
+      ],
+      [
+       0.01054135,
+       5.60011
+      ],
+      [
+       0.01475789,
+       5.59384
+      ],
+      [
+       0.02892547,
+       5.77614
+      ],
+      [
+       0.05669391,
+       5.88578
+      ],
+      [
+       0.11112007,
+       6.12295
+      ],
+      [
+       0.21779533,
+       6.14191
+      ],
+      [
+       0.42687885,
+       6.16658
+      ],
+      [
+       0.83668255,
+       6.25158
+      ],
+      [
+       1.17135558,
+       6.53206
+      ],
+      [
+       1.63989781,
+       6.59893
+      ],
+      [
+       3.2141997,
+       19.04409
+      ]
+     ]
+    },
+    {
+     "x": 8,
+     "best": 0.009716083117267686,
+     "edge": null,
+     "params": 664448,
+     "tokens": 51200,
+     "loss_min": 5.15147,
+     "held_out": false,
+     "key": {
+      "accum": 1,
+      "autocast": "none",
+      "batch": 8,
+      "contig": 0,
+      "d": 128,
+      "data": "fineweb_v1024",
+      "decay": 0.2,
+      "decay_shape": "linear",
+      "emb_lr": null,
+      "eval_seq": 0,
+      "eval_tokens": 16384,
+      "facts": 0,
+      "facts_end": 1.0,
+      "facts_kmax": 16,
+      "facts_per_bin": 64,
+      "facts_start": 0.0,
+      "ff_mult": 2.6666666666666665,
+      "head_lr": null,
+      "heads": 2,
+      "init_std": 0.02,
+      "layers": 2,
+      "min_lr_frac": 0.0,
+      "mom_warmup": 0.0,
+      "momentum": 0.95,
+      "muon_batch": 0,
+      "muon_mult": 1.0,
+      "muon_scale": "max",
+      "nesterov": 1,
+      "norm_lr": null,
+      "pad_vocab": 0,
+      "qk_norm": 1,
+      "repeat_shift": 0,
+      "res_alpha": 0.0,
+      "sched": "cos",
+      "seq": 64,
+      "seq_cycles": 8,
+      "seq_ramp": "geo",
+      "seq_start": 0,
+      "seq_warm": 0.0,
+      "skip_batches": 0,
+      "steps": 100,
+      "unigram_logit": 0,
+      "unique_offset": 0,
+      "unique_tokens": 0,
+      "warmup": 0.05,
+      "warmup_on": "all",
+      "warmup_steps": -1,
+      "wd": 0.0,
+      "zloss": 0.0
+     },
+     "curve": [
+      [
+       0.001,
+       5.99108
+      ],
+      [
+       0.00196,
+       5.70185
+      ],
+      [
+       0.0038416,
+       5.34175
+      ],
+      [
+       0.00537824,
+       5.21976
+      ],
+      [
+       0.00752954,
+       5.15665
+      ],
+      [
+       0.01054135,
+       5.15147
+      ],
+      [
+       0.01475789,
+       5.16639
+      ],
+      [
+       0.02892547,
+       5.23954
+      ],
+      [
+       0.05669391,
+       5.55692
+      ],
+      [
+       0.11112007,
+       6.05992
+      ],
+      [
+       0.21779533,
+       6.1328
+      ],
+      [
+       0.42687885,
+       6.14165
+      ],
+      [
+       0.5976304,
+       6.16491
+      ],
+      [
+       0.83668255,
+       6.20067
+      ],
+      [
+       1.63989781,
+       6.6393
+      ]
+     ]
+    },
+    {
+     "x": 16,
+     "best": 0.011153387436784845,
+     "edge": null,
+     "params": 664448,
+     "tokens": 102400,
+     "loss_min": 4.72927,
+     "held_out": false,
+     "key": {
+      "accum": 1,
+      "autocast": "none",
+      "batch": 16,
+      "contig": 0,
+      "d": 128,
+      "data": "fineweb_v1024",
+      "decay": 0.2,
+      "decay_shape": "linear",
+      "emb_lr": null,
+      "eval_seq": 0,
+      "eval_tokens": 16384,
+      "facts": 0,
+      "facts_end": 1.0,
+      "facts_kmax": 16,
+      "facts_per_bin": 64,
+      "facts_start": 0.0,
+      "ff_mult": 2.6666666666666665,
+      "head_lr": null,
+      "heads": 2,
+      "init_std": 0.02,
+      "layers": 2,
+      "min_lr_frac": 0.0,
+      "mom_warmup": 0.0,
+      "momentum": 0.95,
+      "muon_batch": 0,
+      "muon_mult": 1.0,
+      "muon_scale": "max",
+      "nesterov": 1,
+      "norm_lr": null,
+      "pad_vocab": 0,
+      "qk_norm": 1,
+      "repeat_shift": 0,
+      "res_alpha": 0.0,
+      "sched": "cos",
+      "seq": 64,
+      "seq_cycles": 8,
+      "seq_ramp": "geo",
+      "seq_start": 0,
+      "seq_warm": 0.0,
+      "skip_batches": 0,
+      "steps": 100,
+      "unigram_logit": 0,
+      "unique_offset": 0,
+      "unique_tokens": 0,
+      "warmup": 0.05,
+      "warmup_on": "all",
+      "warmup_steps": -1,
+      "wd": 0.0,
+      "zloss": 0.0
+     },
+     "curve": [
+      [
+       0.00537824,
+       4.83946
+      ],
+      [
+       0.00752954,
+       4.76685
+      ],
+      [
+       0.01054135,
+       4.72927
+      ],
+      [
+       0.01475789,
+       4.74797
+      ],
+      [
+       0.02066105,
+       4.76843
+      ],
+      [
+       0.02892547,
+       4.78053
+      ],
+      [
+       0.04049565,
+       4.86418
+      ]
+     ]
+    },
+    {
+     "x": 32,
+     "best": 0.0133381927273558,
+     "edge": null,
+     "params": 664448,
+     "tokens": 204800,
+     "loss_min": 4.48277,
+     "held_out": false,
+     "key": {
+      "accum": 1,
+      "autocast": "none",
+      "batch": 32,
+      "contig": 0,
+      "d": 128,
+      "data": "fineweb_v1024",
+      "decay": 0.2,
+      "decay_shape": "linear",
+      "emb_lr": null,
+      "eval_seq": 0,
+      "eval_tokens": 16384,
+      "facts": 0,
+      "facts_end": 1.0,
+      "facts_kmax": 16,
+      "facts_per_bin": 64,
+      "facts_start": 0.0,
+      "ff_mult": 2.6666666666666665,
+      "head_lr": null,
+      "heads": 2,
+      "init_std": 0.02,
+      "layers": 2,
+      "min_lr_frac": 0.0,
+      "mom_warmup": 0.0,
+      "momentum": 0.95,
+      "muon_batch": 0,
+      "muon_mult": 1.0,
+      "muon_scale": "max",
+      "nesterov": 1,
+      "norm_lr": null,
+      "pad_vocab": 0,
+      "qk_norm": 1,
+      "repeat_shift": 0,
+      "res_alpha": 0.0,
+      "sched": "cos",
+      "seq": 64,
+      "seq_cycles": 8,
+      "seq_ramp": "geo",
+      "seq_start": 0,
+      "seq_warm": 0.0,
+      "skip_batches": 0,
+      "steps": 100,
+      "unigram_logit": 0,
+      "unique_offset": 0,
+      "unique_tokens": 0,
+      "warmup": 0.05,
+      "warmup_on": "all",
+      "warmup_steps": -1,
+      "wd": 0.0,
+      "zloss": 0.0
+     },
+     "curve": [
+      [
+       0.00537824,
+       4.57721
+      ],
+      [
+       0.00752954,
+       4.52147
+      ],
+      [
+       0.01054135,
+       4.48867
+      ],
+      [
+       0.01475789,
+       4.48277
+      ],
+      [
+       0.02066105,
+       4.50646
+      ],
+      [
+       0.02892547,
+       4.50683
+      ],
+      [
+       0.04049565,
+       4.55796
+      ]
+     ]
+    },
+    {
+     "x": 64,
+     "best": 0.010716282185138057,
+     "edge": null,
+     "params": 664448,
+     "tokens": 409600,
+     "loss_min": 4.28273,
+     "held_out": false,
+     "key": {
+      "accum": 1,
+      "autocast": "none",
+      "batch": 64,
+      "contig": 0,
+      "d": 128,
+      "data": "fineweb_v1024",
+      "decay": 0.2,
+      "decay_shape": "linear",
+      "emb_lr": null,
+      "eval_seq": 0,
+      "eval_tokens": 16384,
+      "facts": 0,
+      "facts_end": 1.0,
+      "facts_kmax": 16,
+      "facts_per_bin": 64,
+      "facts_start": 0.0,
+      "ff_mult": 2.6666666666666665,
+      "head_lr": null,
+      "heads": 2,
+      "init_std": 0.02,
+      "layers": 2,
+      "min_lr_frac": 0.0,
+      "mom_warmup": 0.0,
+      "momentum": 0.95,
+      "muon_batch": 0,
+      "muon_mult": 1.0,
+      "muon_scale": "max",
+      "nesterov": 1,
+      "norm_lr": null,
+      "pad_vocab": 0,
+      "qk_norm": 1,
+      "repeat_shift": 0,
+      "res_alpha": 0.0,
+      "sched": "cos",
+      "seq": 64,
+      "seq_cycles": 8,
+      "seq_ramp": "geo",
+      "seq_start": 0,
+      "seq_warm": 0.0,
+      "skip_batches": 0,
+      "steps": 100,
+      "unigram_logit": 0,
+      "unique_offset": 0,
+      "unique_tokens": 0,
+      "warmup": 0.05,
+      "warmup_on": "all",
+      "warmup_steps": -1,
+      "wd": 0.0,
+      "zloss": 0.0
+     },
+     "curve": [
+      [
+       0.00537824,
+       4.37264
+      ],
+      [
+       0.00752954,
+       4.3022
+      ],
+      [
+       0.01054135,
+       4.28273
+      ],
+      [
+       0.01475789,
+       4.29873
+      ],
+      [
+       0.02066105,
+       4.30607
+      ],
+      [
+       0.02892547,
+       4.33996
+      ],
+      [
+       0.04049565,
+       4.36925
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "key": {
+    "accum": 1,
+    "autocast": "none",
+    "contig": 0,
+    "d": 32,
+    "data": "fineweb_v1024",
+    "decay": 0.2,
+    "decay_shape": "linear",
+    "emb_lr": null,
+    "eval_seq": 0,
+    "eval_tokens": 16384,
+    "facts": 0,
+    "facts_end": 1.0,
+    "facts_kmax": 16,
+    "facts_per_bin": 64,
+    "facts_start": 0.0,
+    "ff_mult": 2.6666666666666665,
+    "head_lr": null,
+    "heads": 1,
+    "init_std": 0.02,
+    "layers": 2,
+    "min_lr_frac": 0.0,
+    "mom_warmup": 0.0,
+    "momentum": 0.95,
+    "muon_batch": 0,
+    "muon_mult": 1.0,
+    "muon_scale": "max",
+    "nesterov": 1,
+    "norm_lr": null,
+    "pad_vocab": 0,
+    "qk_norm": 1,
+    "repeat_shift": 0,
+    "res_alpha": 0.0,
+    "sched": "cos",
+    "seq": 64,
+    "seq_cycles": 8,
+    "seq_ramp": "geo",
+    "seq_start": 0,
+    "seq_warm": 0.0,
+    "skip_batches": 0,
+    "steps": 100,
+    "unigram_logit": 0,
+    "unique_offset": 0,
+    "unique_tokens": 0,
+    "warmup": 0.05,
+    "warmup_on": "all",
+    "warmup_steps": -1,
+    "wd": 0.0,
+    "zloss": 0.0
+   },
+   "anchor_x": 8,
+   "anchor_best": 0.026105063537128794,
+   "sweeps": [
+    {
+     "x": 2,
+     "best": 0.012337233113285547,
+     "edge": null,
+     "params": 92448,
+     "tokens": 12800,
+     "loss_min": 5.87069,
+     "held_out": false,
+     "key": {
+      "accum": 1,
+      "autocast": "none",
+      "batch": 2,
+      "contig": 0,
+      "d": 32,
+      "data": "fineweb_v1024",
+      "decay": 0.2,
+      "decay_shape": "linear",
+      "emb_lr": null,
+      "eval_seq": 0,
+      "eval_tokens": 16384,
+      "facts": 0,
+      "facts_end": 1.0,
+      "facts_kmax": 16,
+      "facts_per_bin": 64,
+      "facts_start": 0.0,
+      "ff_mult": 2.6666666666666665,
+      "head_lr": null,
+      "heads": 1,
+      "init_std": 0.02,
+      "layers": 2,
+      "min_lr_frac": 0.0,
+      "mom_warmup": 0.0,
+      "momentum": 0.95,
+      "muon_batch": 0,
+      "muon_mult": 1.0,
+      "muon_scale": "max",
+      "nesterov": 1,
+      "norm_lr": null,
+      "pad_vocab": 0,
+      "qk_norm": 1,
+      "repeat_shift": 0,
+      "res_alpha": 0.0,
+      "sched": "cos",
+      "seq": 64,
+      "seq_cycles": 8,
+      "seq_ramp": "geo",
+      "seq_start": 0,
+      "seq_warm": 0.0,
+      "skip_batches": 0,
+      "steps": 100,
+      "unigram_logit": 0,
+      "unique_offset": 0,
+      "unique_tokens": 0,
+      "warmup": 0.05,
+      "warmup_on": "all",
+      "warmup_steps": -1,
+      "wd": 0.0,
+      "zloss": 0.0
+     },
+     "curve": [
+      [
+       0.00196,
+       6.22812
+      ],
+      [
+       0.0038416,
+       6.07518
+      ],
+      [
+       0.00752954,
+       5.90885
+      ],
+      [
+       0.01054135,
+       5.87069
+      ],
+      [
+       0.01475789,
+       5.87197
+      ],
+      [
+       0.02066105,
+       5.89064
+      ],
+      [
+       0.02892547,
+       5.9434
+      ],
+      [
+       0.05669391,
+       6.1019
+      ],
+      [
+       0.11112007,
+       6.17841
+      ],
+      [
+       0.21779533,
+       6.18856
+      ],
+      [
+       0.42687885,
+       6.18857
+      ],
+      [
+       0.83668255,
+       6.22612
+      ],
+      [
+       1.63989781,
+       6.34758
+      ],
+      [
+       3.2141997,
+       6.84688
+      ],
+      [
+       4.49987958,
+       8.24916
+      ],
+      [
+       6.29983141,
+       12.10994
+      ]
+     ]
+    },
+    {
+     "x": 4,
+     "best": 0.016475576649281305,
+     "edge": null,
+     "params": 92448,
+     "tokens": 25600,
+     "loss_min": 5.52256,
+     "held_out": false,
+     "key": {
+      "accum": 1,
+      "autocast": "none",
+      "batch": 4,
+      "contig": 0,
+      "d": 32,
+      "data": "fineweb_v1024",
+      "decay": 0.2,
+      "decay_shape": "linear",
+      "emb_lr": null,
+      "eval_seq": 0,
+      "eval_tokens": 16384,
+      "facts": 0,
+      "facts_end": 1.0,
+      "facts_kmax": 16,
+      "facts_per_bin": 64,
+      "facts_start": 0.0,
+      "ff_mult": 2.6666666666666665,
+      "head_lr": null,
+      "heads": 1,
+      "init_std": 0.02,
+      "layers": 2,
+      "min_lr_frac": 0.0,
+      "mom_warmup": 0.0,
+      "momentum": 0.95,
+      "muon_batch": 0,
+      "muon_mult": 1.0,
+      "muon_scale": "max",
+      "nesterov": 1,
+      "norm_lr": null,
+      "pad_vocab": 0,
+      "qk_norm": 1,
+      "repeat_shift": 0,
+      "res_alpha": 0.0,
+      "sched": "cos",
+      "seq": 64,
+      "seq_cycles": 8,
+      "seq_ramp": "geo",
+      "seq_start": 0,
+      "seq_warm": 0.0,
+      "skip_batches": 0,
+      "steps": 100,
+      "unigram_logit": 0,
+      "unique_offset": 0,
+      "unique_tokens": 0,
+      "warmup": 0.05,
+      "warmup_on": "all",
+      "warmup_steps": -1,
+      "wd": 0.0,
+      "zloss": 0.0
+     },
+     "curve": [
+      [
+       0.00196,
+       6.14504
+      ],
+      [
+       0.0038416,
+       5.90208
+      ],
+      [
+       0.00752954,
+       5.64596
+      ],
+      [
+       0.01054135,
+       5.56407
+      ],
+      [
+       0.01475789,
+       5.52256
+      ],
+      [
+       0.02066105,
+       5.53123
+      ],
+      [
+       0.02892547,
+       5.58126
+      ],
+      [
+       0.05669391,
+       5.72166
+      ],
+      [
+       0.11112007,
+       6.01038
+      ],
+      [
+       0.21779533,
+       6.13405
+      ],
+      [
+       0.42687885,
+       6.13566
+      ],
+      [
+       0.83668255,
+       6.16827
+      ],
+      [
+       1.63989781,
+       6.28624
+      ],
+      [
+       2.29585693,
+       6.48746
+      ],
+      [
+       3.2141997,
+       6.9949
+      ]
+     ]
+    },
+    {
+     "x": 8,
+     "best": 0.026105063537128794,
+     "edge": null,
+     "params": 92448,
+     "tokens": 51200,
+     "loss_min": 5.16039,
+     "held_out": false,
+     "key": {
+      "accum": 1,
+      "autocast": "none",
+      "batch": 8,
+      "contig": 0,
+      "d": 32,
+      "data": "fineweb_v1024",
+      "decay": 0.2,
+      "decay_shape": "linear",
+      "emb_lr": null,
+      "eval_seq": 0,
+      "eval_tokens": 16384,
+      "facts": 0,
+      "facts_end": 1.0,
+      "facts_kmax": 16,
+      "facts_per_bin": 64,
+      "facts_start": 0.0,
+      "ff_mult": 2.6666666666666665,
+      "head_lr": null,
+      "heads": 1,
+      "init_std": 0.02,
+      "layers": 2,
+      "min_lr_frac": 0.0,
+      "mom_warmup": 0.0,
+      "momentum": 0.95,
+      "muon_batch": 0,
+      "muon_mult": 1.0,
+      "muon_scale": "max",
+      "nesterov": 1,
+      "norm_lr": null,
+      "pad_vocab": 0,
+      "qk_norm": 1,
+      "repeat_shift": 0,
+      "res_alpha": 0.0,
+      "sched": "cos",
+      "seq": 64,
+      "seq_cycles": 8,
+      "seq_ramp": "geo",
+      "seq_start": 0,
+      "seq_warm": 0.0,
+      "skip_batches": 0,
+      "steps": 100,
+      "unigram_logit": 0,
+      "unique_offset": 0,
+      "unique_tokens": 0,
+      "warmup": 0.05,
+      "warmup_on": "all",
+      "warmup_steps": -1,
+      "wd": 0.0,
+      "zloss": 0.0
+     },
+     "curve": [
+      [
+       0.0038416,
+       5.69303
+      ],
+      [
+       0.00752954,
+       5.36365
+      ],
+      [
+       0.01475789,
+       5.16621
+      ],
+      [
+       0.02066105,
+       5.17613
+      ],
+      [
+       0.02892547,
+       5.16039
+      ],
+      [
+       0.04049565,
+       5.22533
+      ],
+      [
+       0.05669391,
+       5.30248
+      ],
+      [
+       0.11112007,
+       5.45731
+      ],
+      [
+       0.21779533,
+       6.00978
+      ],
+      [
+       0.42687885,
+       6.12564
+      ],
+      [
+       0.83668255,
+       6.12876
+      ],
+      [
+       1.17135558,
+       6.15535
+      ],
+      [
+       1.63989781,
+       6.30407
+      ],
+      [
+       3.2141997,
+       6.47544
+      ]
+     ]
+    },
+    {
+     "x": 16,
+     "best": 0.0240420136451952,
+     "edge": null,
+     "params": 92448,
+     "tokens": 102400,
+     "loss_min": 4.82472,
+     "held_out": false,
+     "key": {
+      "accum": 1,
+      "autocast": "none",
+      "batch": 16,
+      "contig": 0,
+      "d": 32,
+      "data": "fineweb_v1024",
+      "decay": 0.2,
+      "decay_shape": "linear",
+      "emb_lr": null,
+      "eval_seq": 0,
+      "eval_tokens": 16384,
+      "facts": 0,
+      "facts_end": 1.0,
+      "facts_kmax": 16,
+      "facts_per_bin": 64,
+      "facts_start": 0.0,
+      "ff_mult": 2.6666666666666665,
+      "head_lr": null,
+      "heads": 1,
+      "init_std": 0.02,
+      "layers": 2,
+      "min_lr_frac": 0.0,
+      "mom_warmup": 0.0,
+      "momentum": 0.95,
+      "muon_batch": 0,
+      "muon_mult": 1.0,
+      "muon_scale": "max",
+      "nesterov": 1,
+      "norm_lr": null,
+      "pad_vocab": 0,
+      "qk_norm": 1,
+      "repeat_shift": 0,
+      "res_alpha": 0.0,
+      "sched": "cos",
+      "seq": 64,
+      "seq_cycles": 8,
+      "seq_ramp": "geo",
+      "seq_start": 0,
+      "seq_warm": 0.0,
+      "skip_batches": 0,
+      "steps": 100,
+      "unigram_logit": 0,
+      "unique_offset": 0,
+      "unique_tokens": 0,
+      "warmup": 0.05,
+      "warmup_on": "all",
+      "warmup_steps": -1,
+      "wd": 0.0,
+      "zloss": 0.0
+     },
+     "curve": [
+      [
+       0.0038416,
+       5.4994
+      ],
+      [
+       0.00752954,
+       5.09867
+      ],
+      [
+       0.01475789,
+       4.84983
+      ],
+      [
+       0.02066105,
+       4.82472
+      ],
+      [
+       0.02892547,
+       4.82603
+      ],
+      [
+       0.04049565,
+       4.85446
+      ],
+      [
+       0.05669391,
+       4.87626
+      ],
+      [
+       0.11112007,
+       5.02617
+      ],
+      [
+       0.21779533,
+       5.56939
+      ],
+      [
+       0.30491347,
+       5.94437
+      ],
+      [
+       0.42687885,
+       6.06448
+      ],
+      [
+       0.83668255,
+       6.10425
+      ]
+     ]
+    },
+    {
+     "x": 32,
+     "best": 0.02621991297440617,
+     "edge": null,
+     "params": 92448,
+     "tokens": 204800,
+     "loss_min": 4.60115,
+     "held_out": false,
+     "key": {
+      "accum": 1,
+      "autocast": "none",
+      "batch": 32,
+      "contig": 0,
+      "d": 32,
+      "data": "fineweb_v1024",
+      "decay": 0.2,
+      "decay_shape": "linear",
+      "emb_lr": null,
+      "eval_seq": 0,
+      "eval_tokens": 16384,
+      "facts": 0,
+      "facts_end": 1.0,
+      "facts_kmax": 16,
+      "facts_per_bin": 64,
+      "facts_start": 0.0,
+      "ff_mult": 2.6666666666666665,
+      "head_lr": null,
+      "heads": 1,
+      "init_std": 0.02,
+      "layers": 2,
+      "min_lr_frac": 0.0,
+      "mom_warmup": 0.0,
+      "momentum": 0.95,
+      "muon_batch": 0,
+      "muon_mult": 1.0,
+      "muon_scale": "max",
+      "nesterov": 1,
+      "norm_lr": null,
+      "pad_vocab": 0,
+      "qk_norm": 1,
+      "repeat_shift": 0,
+      "res_alpha": 0.0,
+      "sched": "cos",
+      "seq": 64,
+      "seq_cycles": 8,
+      "seq_ramp": "geo",
+      "seq_start": 0,
+      "seq_warm": 0.0,
+      "skip_batches": 0,
+      "steps": 100,
+      "unigram_logit": 0,
+      "unique_offset": 0,
+      "unique_tokens": 0,
+      "warmup": 0.05,
+      "warmup_on": "all",
+      "warmup_steps": -1,
+      "wd": 0.0,
+      "zloss": 0.0
+     },
+     "curve": [
+      [
+       0.0038416,
+       5.30825
+      ],
+      [
+       0.00752954,
+       4.86704
+      ],
+      [
+       0.01475789,
+       4.6317
+      ],
+      [
+       0.02066105,
+       4.6056
+      ],
+      [
+       0.02892547,
+       4.60115
+      ],
+      [
+       0.04049565,
+       4.61808
+      ],
+      [
+       0.05669391,
+       4.62577
+      ],
+      [
+       0.11112007,
+       4.63815
+      ],
+      [
+       0.21779533,
+       4.90893
+      ],
+      [
+       0.30491347,
+       5.53806
+      ],
+      [
+       0.42687885,
+       6.06394
+      ]
+     ]
+    },
+    {
+     "x": 64,
+     "best": 0.050360531980450395,
+     "edge": null,
+     "params": 92448,
+     "tokens": 409600,
+     "loss_min": 4.46787,
+     "held_out": false,
+     "key": {
+      "accum": 1,
+      "autocast": "none",
+      "batch": 64,
+      "contig": 0,
+      "d": 32,
+      "data": "fineweb_v1024",
+      "decay": 0.2,
+      "decay_shape": "linear",
+      "emb_lr": null,
+      "eval_seq": 0,
+      "eval_tokens": 16384,
+      "facts": 0,
+      "facts_end": 1.0,
+      "facts_kmax": 16,
+      "facts_per_bin": 64,
+      "facts_start": 0.0,
+      "ff_mult": 2.6666666666666665,
+      "head_lr": null,
+      "heads": 1,
+      "init_std": 0.02,
+      "layers": 2,
+      "min_lr_frac": 0.0,
+      "mom_warmup": 0.0,
+      "momentum": 0.95,
+      "muon_batch": 0,
+      "muon_mult": 1.0,
+      "muon_scale": "max",
+      "nesterov": 1,
+      "norm_lr": null,
+      "pad_vocab": 0,
+      "qk_norm": 1,
+      "repeat_shift": 0,
+      "res_alpha": 0.0,
+      "sched": "cos",
+      "seq": 64,
+      "seq_cycles": 8,
+      "seq_ramp": "geo",
+      "seq_start": 0,
+      "seq_warm": 0.0,
+      "skip_batches": 0,
+      "steps": 100,
+      "unigram_logit": 0,
+      "unique_offset": 0,
+      "unique_tokens": 0,
+      "warmup": 0.05,
+      "warmup_on": "all",
+      "warmup_steps": -1,
+      "wd": 0.0,
+      "zloss": 0.0
+     },
+     "curve": [
+      [
+       0.01054135,
+       4.57139
+      ],
+      [
+       0.01475789,
+       4.50583
+      ],
+      [
+       0.02066105,
+       4.48463
+      ],
+      [
+       0.02892547,
+       4.47198
+      ],
+      [
+       0.04049565,
+       4.47074
+      ],
+      [
+       0.05669391,
+       4.46787
+      ],
+      [
+       0.07937148,
+       4.4844
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "key": {
+    "accum": 1,
+    "autocast": "none",
+    "contig": 0,
+    "d": 64,
+    "data": "fineweb_v1024",
+    "decay": 0.2,
+    "decay_shape": "linear",
+    "emb_lr": null,
+    "eval_seq": 0,
+    "eval_tokens": 16384,
+    "facts": 0,
+    "facts_end": 1.0,
+    "facts_kmax": 16,
+    "facts_per_bin": 64,
+    "facts_start": 0.0,
+    "ff_mult": 2.6666666666666665,
+    "head_lr": null,
+    "heads": 1,
+    "init_std": 0.02,
+    "layers": 2,
+    "min_lr_frac": 0.0,
+    "mom_warmup": 0.0,
+    "momentum": 0.95,
+    "muon_batch": 0,
+    "muon_mult": 1.0,
+    "muon_scale": "max",
+    "nesterov": 1,
+    "norm_lr": null,
+    "pad_vocab": 0,
+    "qk_norm": 1,
+    "repeat_shift": 0,
+    "res_alpha": 0.0,
+    "sched": "cos",
+    "seq": 64,
+    "seq_cycles": 8,
+    "seq_ramp": "geo",
+    "seq_start": 0,
+    "seq_warm": 0.0,
+    "skip_batches": 0,
+    "steps": 100,
+    "unigram_logit": 0,
+    "unique_offset": 0,
+    "unique_tokens": 0,
+    "warmup": 0.05,
+    "warmup_on": "all",
+    "warmup_steps": -1,
+    "wd": 0.0,
+    "zloss": 0.0
+   },
+   "anchor_x": 8,
+   "anchor_best": 0.012340303728963383,
+   "sweeps": [
+    {
+     "x": 2,
+     "best": 0.008245585420835514,
+     "edge": null,
+     "params": 238144,
+     "tokens": 12800,
+     "loss_min": 5.8951,
+     "held_out": false,
+     "key": {
+      "accum": 1,
+      "autocast": "none",
+      "batch": 2,
+      "contig": 0,
+      "d": 64,
+      "data": "fineweb_v1024",
+      "decay": 0.2,
+      "decay_shape": "linear",
+      "emb_lr": null,
+      "eval_seq": 0,
+      "eval_tokens": 16384,
+      "facts": 0,
+      "facts_end": 1.0,
+      "facts_kmax": 16,
+      "facts_per_bin": 64,
+      "facts_start": 0.0,
+      "ff_mult": 2.6666666666666665,
+      "head_lr": null,
+      "heads": 1,
+      "init_std": 0.02,
+      "layers": 2,
+      "min_lr_frac": 0.0,
+      "mom_warmup": 0.0,
+      "momentum": 0.95,
+      "muon_batch": 0,
+      "muon_mult": 1.0,
+      "muon_scale": "max",
+      "nesterov": 1,
+      "norm_lr": null,
+      "pad_vocab": 0,
+      "qk_norm": 1,
+      "repeat_shift": 0,
+      "res_alpha": 0.0,
+      "sched": "cos",
+      "seq": 64,
+      "seq_cycles": 8,
+      "seq_ramp": "geo",
+      "seq_start": 0,
+      "seq_warm": 0.0,
+      "skip_batches": 0,
+      "steps": 100,
+      "unigram_logit": 0,
+      "unique_offset": 0,
+      "unique_tokens": 0,
+      "warmup": 0.05,
+      "warmup_on": "all",
+      "warmup_steps": -1,
+      "wd": 0.0,
+      "zloss": 0.0
+     },
+     "curve": [
+      [
+       0.001,
+       6.21154
+      ],
+      [
+       0.00196,
+       6.11857
+      ],
+      [
+       0.0038416,
+       5.99731
+      ],
+      [
+       0.00537824,
+       5.93795
+      ],
+      [
+       0.00752954,
+       5.8951
+      ],
+      [
+       0.01054135,
+       5.9079
+      ],
+      [
+       0.01475789,
+       5.91953
+      ],
+      [
+       0.02892547,
+       6.07382
+      ],
+      [
+       0.05669391,
+       6.12528
+      ],
+      [
+       0.11112007,
+       6.16325
+      ],
+      [
+       0.21779533,
+       6.19826
+      ],
+      [
+       0.42687885,
+       6.20221
+      ],
+      [
+       0.83668255,
+       6.27222
+      ],
+      [
+       1.63989781,
+       6.74051
+      ],
+      [
+       2.29585693,
+       6.92467
+      ],
+      [
+       3.2141997,
+       8.68798
+      ]
+     ]
+    },
+    {
+     "x": 4,
+     "best": 0.010690683674971573,
+     "edge": null,
+     "params": 238144,
+     "tokens": 25600,
+     "loss_min": 5.52653,
+     "held_out": false,
+     "key": {
+      "accum": 1,
+      "autocast": "none",
+      "batch": 4,
+      "contig": 0,
+      "d": 64,
+      "data": "fineweb_v1024",
+      "decay": 0.2,
+      "decay_shape": "linear",
+      "emb_lr": null,
+      "eval_seq": 0,
+      "eval_tokens": 16384,
+      "facts": 0,
+      "facts_end": 1.0,
+      "facts_kmax": 16,
+      "facts_per_bin": 64,
+      "facts_start": 0.0,
+      "ff_mult": 2.6666666666666665,
+      "head_lr": null,
+      "heads": 1,
+      "init_std": 0.02,
+      "layers": 2,
+      "min_lr_frac": 0.0,
+      "mom_warmup": 0.0,
+      "momentum": 0.95,
+      "muon_batch": 0,
+      "muon_mult": 1.0,
+      "muon_scale": "max",
+      "nesterov": 1,
+      "norm_lr": null,
+      "pad_vocab": 0,
+      "qk_norm": 1,
+      "repeat_shift": 0,
+      "res_alpha": 0.0,
+      "sched": "cos",
+      "seq": 64,
+      "seq_cycles": 8,
+      "seq_ramp": "geo",
+      "seq_start": 0,
+      "seq_warm": 0.0,
+      "skip_batches": 0,
+      "steps": 100,
+      "unigram_logit": 0,
+      "unique_offset": 0,
+      "unique_tokens": 0,
+      "warmup": 0.05,
+      "warmup_on": "all",
+      "warmup_steps": -1,
+      "wd": 0.0,
+      "zloss": 0.0
+     },
+     "curve": [
+      [
+       0.00196,
+       6.00535
+      ],
+      [
+       0.0038416,
+       5.76192
+      ],
+      [
+       0.00752954,
+       5.55394
+      ],
+      [
+       0.01054135,
+       5.52653
+      ],
+      [
+       0.01475789,
+       5.54971
+      ],
+      [
+       0.02066105,
+       5.56887
+      ],
+      [
+       0.02892547,
+       5.68802
+      ],
+      [
+       0.05669391,
+       5.91768
+      ],
+      [
+       0.11112007,
+       6.12675
+      ],
+      [
+       0.21779533,
+       6.13566
+      ],
+      [
+       0.42687885,
+       6.14601
+      ],
+      [
+       0.83668255,
+       6.19626
+      ],
+      [
+       1.63989781,
+       6.50729
+      ],
+      [
+       2.29585693,
+       6.76375
+      ],
+      [
+       3.2141997,
+       10.58443
+      ]
+     ]
+    },
+    {
+     "x": 8,
+     "best": 0.012340303728963383,
+     "edge": null,
+     "params": 238144,
+     "tokens": 51200,
+     "loss_min": 5.11668,
+     "held_out": false,
+     "key": {
+      "accum": 1,
+      "autocast": "none",
+      "batch": 8,
+      "contig": 0,
+      "d": 64,
+      "data": "fineweb_v1024",
+      "decay": 0.2,
+      "decay_shape": "linear",
+      "emb_lr": null,
+      "eval_seq": 0,
+      "eval_tokens": 16384,
+      "facts": 0,
+      "facts_end": 1.0,
+      "facts_kmax": 16,
+      "facts_per_bin": 64,
+      "facts_start": 0.0,
+      "ff_mult": 2.6666666666666665,
+      "head_lr": null,
+      "heads": 1,
+      "init_std": 0.02,
+      "layers": 2,
+      "min_lr_frac": 0.0,
+      "mom_warmup": 0.0,
+      "momentum": 0.95,
+      "muon_batch": 0,
+      "muon_mult": 1.0,
+      "muon_scale": "max",
+      "nesterov": 1,
+      "norm_lr": null,
+      "pad_vocab": 0,
+      "qk_norm": 1,
+      "repeat_shift": 0,
+      "res_alpha": 0.0,
+      "sched": "cos",
+      "seq": 64,
+      "seq_cycles": 8,
+      "seq_ramp": "geo",
+      "seq_start": 0,
+      "seq_warm": 0.0,
+      "skip_batches": 0,
+      "steps": 100,
+      "unigram_logit": 0,
+      "unique_offset": 0,
+      "unique_tokens": 0,
+      "warmup": 0.05,
+      "warmup_on": "all",
+      "warmup_steps": -1,
+      "wd": 0.0,
+      "zloss": 0.0
+     },
+     "curve": [
+      [
+       0.00196,
+       5.85465
+      ],
+      [
+       0.0038416,
+       5.46854
+      ],
+      [
+       0.00752954,
+       5.17072
+      ],
+      [
+       0.01054135,
+       5.11668
+      ],
+      [
+       0.01475789,
+       5.11845
+      ],
+      [
+       0.02066105,
+       5.165
+      ],
+      [
+       0.02892547,
+       5.19164
+      ],
+      [
+       0.05669391,
+       5.37204
+      ],
+      [
+       0.11112007,
+       5.84076
+      ],
+      [
+       0.21779533,
+       6.09729
+      ],
+      [
+       0.30491347,
+       6.1327
+      ],
+      [
+       0.42687885,
+       6.14016
+      ],
+      [
+       0.83668255,
+       6.16711
+      ]
+     ]
+    },
+    {
+     "x": 16,
+     "best": 0.015299753747714206,
+     "edge": null,
+     "params": 238144,
+     "tokens": 102400,
+     "loss_min": 4.74688,
+     "held_out": false,
+     "key": {
+      "accum": 1,
+      "autocast": "none",
+      "batch": 16,
+      "contig": 0,
+      "d": 64,
+      "data": "fineweb_v1024",
+      "decay": 0.2,
+      "decay_shape": "linear",
+      "emb_lr": null,
+      "eval_seq": 0,
+      "eval_tokens": 16384,
+      "facts": 0,
+      "facts_end": 1.0,
+      "facts_kmax": 16,
+      "facts_per_bin": 64,
+      "facts_start": 0.0,
+      "ff_mult": 2.6666666666666665,
+      "head_lr": null,
+      "heads": 1,
+      "init_std": 0.02,
+      "layers": 2,
+      "min_lr_frac": 0.0,
+      "mom_warmup": 0.0,
+      "momentum": 0.95,
+      "muon_batch": 0,
+      "muon_mult": 1.0,
+      "muon_scale": "max",
+      "nesterov": 1,
+      "norm_lr": null,
+      "pad_vocab": 0,
+      "qk_norm": 1,
+      "repeat_shift": 0,
+      "res_alpha": 0.0,
+      "sched": "cos",
+      "seq": 64,
+      "seq_cycles": 8,
+      "seq_ramp": "geo",
+      "seq_start": 0,
+      "seq_warm": 0.0,
+      "skip_batches": 0,
+      "steps": 100,
+      "unigram_logit": 0,
+      "unique_offset": 0,
+      "unique_tokens": 0,
+      "warmup": 0.05,
+      "warmup_on": "all",
+      "warmup_steps": -1,
+      "wd": 0.0,
+      "zloss": 0.0
+     },
+     "curve": [
+      [
+       0.00196,
+       5.65661
+      ],
+      [
+       0.0038416,
+       5.20766
+      ],
+      [
+       0.00752954,
+       4.85574
+      ],
+      [
+       0.01054135,
+       4.77365
+      ],
+      [
+       0.01475789,
+       4.74688
+      ],
+      [
+       0.02066105,
+       4.7642
+      ],
+      [
+       0.02892547,
+       4.81663
+      ],
+      [
+       0.05669391,
+       4.89855
+      ],
+      [
+       0.11112007,
+       5.134
+      ],
+      [
+       0.1555681,
+       5.68464
+      ],
+      [
+       0.21779533,
+       6.03928
+      ],
+      [
+       0.42687885,
+       6.1155
+      ]
+     ]
+    },
+    {
+     "x": 32,
+     "best": 0.01520248269295394,
+     "edge": null,
+     "params": 238144,
+     "tokens": 204800,
+     "loss_min": 4.52006,
+     "held_out": false,
+     "key": {
+      "accum": 1,
+      "autocast": "none",
+      "batch": 32,
+      "contig": 0,
+      "d": 64,
+      "data": "fineweb_v1024",
+      "decay": 0.2,
+      "decay_shape": "linear",
+      "emb_lr": null,
+      "eval_seq": 0,
+      "eval_tokens": 16384,
+      "facts": 0,
+      "facts_end": 1.0,
+      "facts_kmax": 16,
+      "facts_per_bin": 64,
+      "facts_start": 0.0,
+      "ff_mult": 2.6666666666666665,
+      "head_lr": null,
+      "heads": 1,
+      "init_std": 0.02,
+      "layers": 2,
+      "min_lr_frac": 0.0,
+      "mom_warmup": 0.0,
+      "momentum": 0.95,
+      "muon_batch": 0,
+      "muon_mult": 1.0,
+      "muon_scale": "max",
+      "nesterov": 1,
+      "norm_lr": null,
+      "pad_vocab": 0,
+      "qk_norm": 1,
+      "repeat_shift": 0,
+      "res_alpha": 0.0,
+      "sched": "cos",
+      "seq": 64,
+      "seq_cycles": 8,
+      "seq_ramp": "geo",
+      "seq_start": 0,
+      "seq_warm": 0.0,
+      "skip_batches": 0,
+      "steps": 100,
+      "unigram_logit": 0,
+      "unique_offset": 0,
+      "unique_tokens": 0,
+      "warmup": 0.05,
+      "warmup_on": "all",
+      "warmup_steps": -1,
+      "wd": 0.0,
+      "zloss": 0.0
+     },
+     "curve": [
+      [
+       0.00752954,
+       4.60709
+      ],
+      [
+       0.01054135,
+       4.53473
+      ],
+      [
+       0.01475789,
+       4.52006
+      ],
+      [
+       0.02066105,
+       4.53033
+      ],
+      [
+       0.02892547,
+       4.54635
+      ],
+      [
+       0.04049565,
+       4.56867
+      ],
+      [
+       0.05669391,
+       4.58139
+      ]
+     ]
+    },
+    {
+     "x": 64,
+     "best": 0.01849550380776003,
+     "edge": null,
+     "params": 238144,
+     "tokens": 409600,
+     "loss_min": 4.32142,
+     "held_out": false,
+     "key": {
+      "accum": 1,
+      "autocast": "none",
+      "batch": 64,
+      "contig": 0,
+      "d": 64,
+      "data": "fineweb_v1024",
+      "decay": 0.2,
+      "decay_shape": "linear",
+      "emb_lr": null,
+      "eval_seq": 0,
+      "eval_tokens": 16384,
+      "facts": 0,
+      "facts_end": 1.0,
+      "facts_kmax": 16,
+      "facts_per_bin": 64,
+      "facts_start": 0.0,
+      "ff_mult": 2.6666666666666665,
+      "head_lr": null,
+      "heads": 1,
+      "init_std": 0.02,
+      "layers": 2,
+      "min_lr_frac": 0.0,
+      "mom_warmup": 0.0,
+      "momentum": 0.95,
+      "muon_batch": 0,
+      "muon_mult": 1.0,
+      "muon_scale": "max",
+      "nesterov": 1,
+      "norm_lr": null,
+      "pad_vocab": 0,
+      "qk_norm": 1,
+      "repeat_shift": 0,
+      "res_alpha": 0.0,
+      "sched": "cos",
+      "seq": 64,
+      "seq_cycles": 8,
+      "seq_ramp": "geo",
+      "seq_start": 0,
+      "seq_warm": 0.0,
+      "skip_batches": 0,
+      "steps": 100,
+      "unigram_logit": 0,
+      "unique_offset": 0,
+      "unique_tokens": 0,
+      "warmup": 0.05,
+      "warmup_on": "all",
+      "warmup_steps": -1,
+      "wd": 0.0,
+      "zloss": 0.0
+     },
+     "curve": [
+      [
+       0.00752954,
+       4.41972
+      ],
+      [
+       0.01054135,
+       4.34796
+      ],
+      [
+       0.01475789,
+       4.32957
+      ],
+      [
+       0.02066105,
+       4.32142
+      ],
+      [
+       0.02892547,
+       4.36095
+      ],
+      [
+       0.04049565,
+       4.379
+      ],
+      [
+       0.05669391,
+       4.40957
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "key": {
+    "accum": 1,
+    "autocast": "none",
+    "contig": 0,
+    "d": 256,
+    "data": "fineweb_v1024",
+    "decay": 0.2,
+    "decay_shape": "linear",
+    "emb_lr": null,
+    "eval_seq": 0,
+    "eval_tokens": 16384,
+    "facts": 0,
+    "facts_end": 1.0,
+    "facts_kmax": 16,
+    "facts_per_bin": 64,
+    "facts_start": 0.0,
+    "ff_mult": 2.6666666666666665,
+    "head_lr": null,
+    "heads": 4,
+    "init_std": 0.02,
+    "layers": 2,
+    "min_lr_frac": 0.0,
+    "mom_warmup": 0.0,
+    "momentum": 0.95,
+    "muon_batch": 0,
+    "muon_mult": 1.0,
+    "muon_scale": "max",
+    "nesterov": 1,
+    "norm_lr": null,
+    "pad_vocab": 0,
+    "qk_norm": 1,
+    "repeat_shift": 0,
+    "res_alpha": 0.0,
+    "sched": "cos",
+    "seq": 64,
+    "seq_cycles": 8,
+    "seq_ramp": "geo",
+    "seq_start": 0,
+    "seq_warm": 0.0,
+    "skip_batches": 0,
+    "steps": 100,
+    "unigram_logit": 0,
+    "unique_offset": 0,
+    "unique_tokens": 0,
+    "warmup": 0.05,
+    "warmup_on": "all",
+    "warmup_steps": -1,
+    "wd": 0.0,
+    "zloss": 0.0
+   },
+   "anchor_x": 8,
+   "anchor_best": 0.009109127078242516,
+   "sweeps": [
+    {
+     "x": 2,
+     "best": 0.003865713032428033,
+     "edge": null,
+     "params": 2131456,
+     "tokens": 12800,
+     "loss_min": 5.96121,
+     "held_out": false,
+     "key": {
+      "accum": 1,
+      "autocast": "none",
+      "batch": 2,
+      "contig": 0,
+      "d": 256,
+      "data": "fineweb_v1024",
+      "decay": 0.2,
+      "decay_shape": "linear",
+      "emb_lr": null,
+      "eval_seq": 0,
+      "eval_tokens": 16384,
+      "facts": 0,
+      "facts_end": 1.0,
+      "facts_kmax": 16,
+      "facts_per_bin": 64,
+      "facts_start": 0.0,
+      "ff_mult": 2.6666666666666665,
+      "head_lr": null,
+      "heads": 4,
+      "init_std": 0.02,
+      "layers": 2,
+      "min_lr_frac": 0.0,
+      "mom_warmup": 0.0,
+      "momentum": 0.95,
+      "muon_batch": 0,
+      "muon_mult": 1.0,
+      "muon_scale": "max",
+      "nesterov": 1,
+      "norm_lr": null,
+      "pad_vocab": 0,
+      "qk_norm": 1,
+      "repeat_shift": 0,
+      "res_alpha": 0.0,
+      "sched": "cos",
+      "seq": 64,
+      "seq_cycles": 8,
+      "seq_ramp": "geo",
+      "seq_start": 0,
+      "seq_warm": 0.0,
+      "skip_batches": 0,
+      "steps": 100,
+      "unigram_logit": 0,
+      "unique_offset": 0,
+      "unique_tokens": 0,
+      "warmup": 0.05,
+      "warmup_on": "all",
+      "warmup_steps": -1,
+      "wd": 0.0,
+      "zloss": 0.0
+     },
+     "curve": [
+      [
+       0.002744,
+       5.99077
+      ],
+      [
+       0.0038416,
+       5.96121
+      ],
+      [
+       0.00537824,
+       5.98865
+      ],
+      [
+       0.00752954,
+       6.0043
+      ],
+      [
+       0.01054135,
+       6.10824
+      ],
+      [
+       0.01475789,
+       6.14825
+      ],
+      [
+       0.02066105,
+       6.18454
+      ],
+      [
+       0.02892547,
+       6.10802
+      ]
+     ]
+    },
+    {
+     "x": 4,
+     "best": 0.006704447431773429,
+     "edge": null,
+     "params": 2131456,
+     "tokens": 25600,
+     "loss_min": 5.52908,
+     "held_out": false,
+     "key": {
+      "accum": 1,
+      "autocast": "none",
+      "batch": 4,
+      "contig": 0,
+      "d": 256,
+      "data": "fineweb_v1024",
+      "decay": 0.2,
+      "decay_shape": "linear",
+      "emb_lr": null,
+      "eval_seq": 0,
+      "eval_tokens": 16384,
+      "facts": 0,
+      "facts_end": 1.0,
+      "facts_kmax": 16,
+      "facts_per_bin": 64,
+      "facts_start": 0.0,
+      "ff_mult": 2.6666666666666665,
+      "head_lr": null,
+      "heads": 4,
+      "init_std": 0.02,
+      "layers": 2,
+      "min_lr_frac": 0.0,
+      "mom_warmup": 0.0,
+      "momentum": 0.95,
+      "muon_batch": 0,
+      "muon_mult": 1.0,
+      "muon_scale": "max",
+      "nesterov": 1,
+      "norm_lr": null,
+      "pad_vocab": 0,
+      "qk_norm": 1,
+      "repeat_shift": 0,
+      "res_alpha": 0.0,
+      "sched": "cos",
+      "seq": 64,
+      "seq_cycles": 8,
+      "seq_ramp": "geo",
+      "seq_start": 0,
+      "seq_warm": 0.0,
+      "skip_batches": 0,
+      "steps": 100,
+      "unigram_logit": 0,
+      "unique_offset": 0,
+      "unique_tokens": 0,
+      "warmup": 0.05,
+      "warmup_on": "all",
+      "warmup_steps": -1,
+      "wd": 0.0,
+      "zloss": 0.0
+     },
+     "curve": [
+      [
+       0.002744,
+       5.73735
+      ],
+      [
+       0.0038416,
+       5.6263
+      ],
+      [
+       0.00537824,
+       5.55353
+      ],
+      [
+       0.00752954,
+       5.52908
+      ],
+      [
+       0.01054135,
+       5.66231
+      ],
+      [
+       0.01475789,
+       5.66022
+      ],
+      [
+       0.02066105,
+       5.75701
+      ],
+      [
+       0.02892547,
+       5.83774
+      ]
+     ]
+    },
+    {
+     "x": 8,
+     "best": 0.009109127078242516,
+     "edge": null,
+     "params": 2131456,
+     "tokens": 51200,
+     "loss_min": 5.09731,
+     "held_out": false,
+     "key": {
+      "accum": 1,
+      "autocast": "none",
+      "batch": 8,
+      "contig": 0,
+      "d": 256,
+      "data": "fineweb_v1024",
+      "decay": 0.2,
+      "decay_shape": "linear",
+      "emb_lr": null,
+      "eval_seq": 0,
+      "eval_tokens": 16384,
+      "facts": 0,
+      "facts_end": 1.0,
+      "facts_kmax": 16,
+      "facts_per_bin": 64,
+      "facts_start": 0.0,
+      "ff_mult": 2.6666666666666665,
+      "head_lr": null,
+      "heads": 4,
+      "init_std": 0.02,
+      "layers": 2,
+      "min_lr_frac": 0.0,
+      "mom_warmup": 0.0,
+      "momentum": 0.95,
+      "muon_batch": 0,
+      "muon_mult": 1.0,
+      "muon_scale": "max",
+      "nesterov": 1,
+      "norm_lr": null,
+      "pad_vocab": 0,
+      "qk_norm": 1,
+      "repeat_shift": 0,
+      "res_alpha": 0.0,
+      "sched": "cos",
+      "seq": 64,
+      "seq_cycles": 8,
+      "seq_ramp": "geo",
+      "seq_start": 0,
+      "seq_warm": 0.0,
+      "skip_batches": 0,
+      "steps": 100,
+      "unigram_logit": 0,
+      "unique_offset": 0,
+      "unique_tokens": 0,
+      "warmup": 0.05,
+      "warmup_on": "all",
+      "warmup_steps": -1,
+      "wd": 0.0,
+      "zloss": 0.0
+     },
+     "curve": [
+      [
+       0.002744,
+       5.36356
+      ],
+      [
+       0.0038416,
+       5.24675
+      ],
+      [
+       0.00537824,
+       5.1549
+      ],
+      [
+       0.00752954,
+       5.10272
+      ],
+      [
+       0.01054135,
+       5.09731
+      ],
+      [
+       0.01475789,
+       5.17387
+      ],
+      [
+       0.02066105,
+       5.25076
+      ],
+      [
+       0.02892547,
+       5.40478
+      ]
+     ]
+    },
+    {
+     "x": 16,
+     "best": 0.0077111391659909385,
+     "edge": null,
+     "params": 2131456,
+     "tokens": 102400,
+     "loss_min": 4.7208,
+     "held_out": false,
+     "key": {
+      "accum": 1,
+      "autocast": "none",
+      "batch": 16,
+      "contig": 0,
+      "d": 256,
+      "data": "fineweb_v1024",
+      "decay": 0.2,
+      "decay_shape": "linear",
+      "emb_lr": null,
+      "eval_seq": 0,
+      "eval_tokens": 16384,
+      "facts": 0,
+      "facts_end": 1.0,
+      "facts_kmax": 16,
+      "facts_per_bin": 64,
+      "facts_start": 0.0,
+      "ff_mult": 2.6666666666666665,
+      "head_lr": null,
+      "heads": 4,
+      "init_std": 0.02,
+      "layers": 2,
+      "min_lr_frac": 0.0,
+      "mom_warmup": 0.0,
+      "momentum": 0.95,
+      "muon_batch": 0,
+      "muon_mult": 1.0,
+      "muon_scale": "max",
+      "nesterov": 1,
+      "norm_lr": null,
+      "pad_vocab": 0,
+      "qk_norm": 1,
+      "repeat_shift": 0,
+      "res_alpha": 0.0,
+      "sched": "cos",
+      "seq": 64,
+      "seq_cycles": 8,
+      "seq_ramp": "geo",
+      "seq_start": 0,
+      "seq_warm": 0.0,
+      "skip_batches": 0,
+      "steps": 100,
+      "unigram_logit": 0,
+      "unique_offset": 0,
+      "unique_tokens": 0,
+      "warmup": 0.05,
+      "warmup_on": "all",
+      "warmup_steps": -1,
+      "wd": 0.0,
+      "zloss": 0.0
+     },
+     "curve": [
+      [
+       0.002744,
+       4.99012
+      ],
+      [
+       0.0038416,
+       4.83452
+      ],
+      [
+       0.00537824,
+       4.74671
+      ],
+      [
+       0.00752954,
+       4.7208
+      ],
+      [
+       0.01054135,
+       4.74028
+      ],
+      [
+       0.01475789,
+       4.74451
+      ],
+      [
+       0.02066105,
+       4.76422
+      ],
+      [
+       0.02892547,
+       4.90052
+      ]
+     ]
+    },
+    {
+     "x": 32,
+     "best": 0.008471552941409931,
+     "edge": null,
+     "params": 2131456,
+     "tokens": 204800,
+     "loss_min": 4.45049,
+     "held_out": false,
+     "key": {
+      "accum": 1,
+      "autocast": "none",
+      "batch": 32,
+      "contig": 0,
+      "d": 256,
+      "data": "fineweb_v1024",
+      "decay": 0.2,
+      "decay_shape": "linear",
+      "emb_lr": null,
+      "eval_seq": 0,
+      "eval_tokens": 16384,
+      "facts": 0,
+      "facts_end": 1.0,
+      "facts_kmax": 16,
+      "facts_per_bin": 64,
+      "facts_start": 0.0,
+      "ff_mult": 2.6666666666666665,
+      "head_lr": null,
+      "heads": 4,
+      "init_std": 0.02,
+      "layers": 2,
+      "min_lr_frac": 0.0,
+      "mom_warmup": 0.0,
+      "momentum": 0.95,
+      "muon_batch": 0,
+      "muon_mult": 1.0,
+      "muon_scale": "max",
+      "nesterov": 1,
+      "norm_lr": null,
+      "pad_vocab": 0,
+      "qk_norm": 1,
+      "repeat_shift": 0,
+      "res_alpha": 0.0,
+      "sched": "cos",
+      "seq": 64,
+      "seq_cycles": 8,
+      "seq_ramp": "geo",
+      "seq_start": 0,
+      "seq_warm": 0.0,
+      "skip_batches": 0,
+      "steps": 100,
+      "unigram_logit": 0,
+      "unique_offset": 0,
+      "unique_tokens": 0,
+      "warmup": 0.05,
+      "warmup_on": "all",
+      "warmup_steps": -1,
+      "wd": 0.0,
+      "zloss": 0.0
+     },
+     "curve": [
+      [
+       0.002744,
+       4.6582
+      ],
+      [
+       0.0038416,
+       4.54485
+      ],
+      [
+       0.00537824,
+       4.48407
+      ],
+      [
+       0.00752954,
+       4.45049
+      ],
+      [
+       0.01054135,
+       4.4564
+      ],
+      [
+       0.01475789,
+       4.46616
+      ],
+      [
+       0.02066105,
+       4.50366
+      ],
+      [
+       0.02892547,
+       4.53059
+      ]
+     ]
+    },
+    {
+     "x": 64,
+     "best": 0.011389774105540944,
+     "edge": null,
+     "params": 2131456,
+     "tokens": 409600,
+     "loss_min": 4.2136,
+     "held_out": false,
+     "key": {
+      "accum": 1,
+      "autocast": "none",
+      "batch": 64,
+      "contig": 0,
+      "d": 256,
+      "data": "fineweb_v1024",
+      "decay": 0.2,
+      "decay_shape": "linear",
+      "emb_lr": null,
+      "eval_seq": 0,
+      "eval_tokens": 16384,
+      "facts": 0,
+      "facts_end": 1.0,
+      "facts_kmax": 16,
+      "facts_per_bin": 64,
+      "facts_start": 0.0,
+      "ff_mult": 2.6666666666666665,
+      "head_lr": null,
+      "heads": 4,
+      "init_std": 0.02,
+      "layers": 2,
+      "min_lr_frac": 0.0,
+      "mom_warmup": 0.0,
+      "momentum": 0.95,
+      "muon_batch": 0,
+      "muon_mult": 1.0,
+      "muon_scale": "max",
+      "nesterov": 1,
+      "norm_lr": null,
+      "pad_vocab": 0,
+      "qk_norm": 1,
+      "repeat_shift": 0,
+      "res_alpha": 0.0,
+      "sched": "cos",
+      "seq": 64,
+      "seq_cycles": 8,
+      "seq_ramp": "geo",
+      "seq_start": 0,
+      "seq_warm": 0.0,
+      "skip_batches": 0,
+      "steps": 100,
+      "unigram_logit": 0,
+      "unique_offset": 0,
+      "unique_tokens": 0,
+      "warmup": 0.05,
+      "warmup_on": "all",
+      "warmup_steps": -1,
+      "wd": 0.0,
+      "zloss": 0.0
+     },
+     "curve": [
+      [
+       0.002744,
+       4.43814
+      ],
+      [
+       0.0038416,
+       4.33478
+      ],
+      [
+       0.00537824,
+       4.26005
+      ],
+      [
+       0.00752954,
+       4.23072
+      ],
+      [
+       0.01054135,
+       4.2136
+      ],
+      [
+       0.01475789,
+       4.21993
+      ],
+      [
+       0.02066105,
+       4.28316
+      ],
+      [
+       0.02892547,
+       4.32763
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "key": {
+    "accum": 1,
+    "autocast": "none",
+    "contig": 0,
+    "d": 16,
+    "data": "fineweb_v1024",
+    "decay": 0.2,
+    "decay_shape": "linear",
+    "emb_lr": null,
+    "eval_seq": 0,
+    "eval_tokens": 16384,
+    "facts": 0,
+    "facts_end": 1.0,
+    "facts_kmax": 16,
+    "facts_per_bin": 64,
+    "facts_start": 0.0,
+    "ff_mult": 2.6666666666666665,
+    "head_lr": null,
+    "heads": 1,
+    "init_std": 0.02,
+    "layers": 2,
+    "min_lr_frac": 0.0,
+    "mom_warmup": 0.0,
+    "momentum": 0.95,
+    "muon_batch": 0,
+    "muon_mult": 1.0,
+    "muon_scale": "max",
+    "nesterov": 1,
+    "norm_lr": null,
+    "pad_vocab": 0,
+    "qk_norm": 1,
+    "repeat_shift": 0,
+    "res_alpha": 0.0,
+    "sched": "cos",
+    "seq": 64,
+    "seq_cycles": 8,
+    "seq_ramp": "geo",
+    "seq_start": 0,
+    "seq_warm": 0.0,
+    "skip_batches": 0,
+    "steps": 100,
+    "unigram_logit": 0,
+    "unique_offset": 0,
+    "unique_tokens": 0,
+    "warmup": 0.05,
+    "warmup_on": "all",
+    "warmup_steps": -1,
+    "wd": 0.0,
+    "zloss": 0.0
+   },
+   "anchor_x": 8,
+   "anchor_best": 0.03199516941297824,
+   "sweeps": [
+    {
+     "x": 4,
+     "best": 0.023535401636661072,
+     "edge": null,
+     "params": 41104,
+     "tokens": 25600,
+     "loss_min": 5.65933,
+     "held_out": false,
+     "key": {
+      "accum": 1,
+      "autocast": "none",
+      "batch": 4,
+      "contig": 0,
+      "d": 16,
+      "data": "fineweb_v1024",
+      "decay": 0.2,
+      "decay_shape": "linear",
+      "emb_lr": null,
+      "eval_seq": 0,
+      "eval_tokens": 16384,
+      "facts": 0,
+      "facts_end": 1.0,
+      "facts_kmax": 16,
+      "facts_per_bin": 64,
+      "facts_start": 0.0,
+      "ff_mult": 2.6666666666666665,
+      "head_lr": null,
+      "heads": 1,
+      "init_std": 0.02,
+      "layers": 2,
+      "min_lr_frac": 0.0,
+      "mom_warmup": 0.0,
+      "momentum": 0.95,
+      "muon_batch": 0,
+      "muon_mult": 1.0,
+      "muon_scale": "max",
+      "nesterov": 1,
+      "norm_lr": null,
+      "pad_vocab": 0,
+      "qk_norm": 1,
+      "repeat_shift": 0,
+      "res_alpha": 0.0,
+      "sched": "cos",
+      "seq": 64,
+      "seq_cycles": 8,
+      "seq_ramp": "geo",
+      "seq_start": 0,
+      "seq_warm": 0.0,
+      "skip_batches": 0,
+      "steps": 100,
+      "unigram_logit": 0,
+      "unique_offset": 0,
+      "unique_tokens": 0,
+      "warmup": 0.05,
+      "warmup_on": "all",
+      "warmup_steps": -1,
+      "wd": 0.0,
+      "zloss": 0.0
+     },
+     "curve": [
+      [
+       0.0038416,
+       6.0994
+      ],
+      [
+       0.00752954,
+       5.90409
+      ],
+      [
+       0.01475789,
+       5.70059
+      ],
+      [
+       0.02066105,
+       5.65933
+      ],
+      [
+       0.02892547,
+       5.66458
+      ],
+      [
+       0.04049565,
+       5.71599
+      ],
+      [
+       0.05669391,
+       5.75967
+      ],
+      [
+       0.11112007,
+       5.88715
+      ],
+      [
+       0.21779533,
+       6.12403
+      ],
+      [
+       0.42687885,
+       6.13084
+      ],
+      [
+       0.83668255,
+       6.15291
+      ],
+      [
+       1.63989781,
+       6.16909
+      ],
+      [
+       3.2141997,
+       6.59376
+      ],
+      [
+       4.49987958,
+       6.86647
+      ],
+      [
+       6.29983141,
+       6.82909
+      ],
+      [
+       12.34766957,
+       15.00895
+      ]
+     ]
+    },
+    {
+     "x": 8,
+     "best": 0.03199516941297824,
+     "edge": null,
+     "params": 41104,
+     "tokens": 51200,
+     "loss_min": 5.29316,
+     "held_out": false,
+     "key": {
+      "accum": 1,
+      "autocast": "none",
+      "batch": 8,
+      "contig": 0,
+      "d": 16,
+      "data": "fineweb_v1024",
+      "decay": 0.2,
+      "decay_shape": "linear",
+      "emb_lr": null,
+      "eval_seq": 0,
+      "eval_tokens": 16384,
+      "facts": 0,
+      "facts_end": 1.0,
+      "facts_kmax": 16,
+      "facts_per_bin": 64,
+      "facts_start": 0.0,
+      "ff_mult": 2.6666666666666665,
+      "head_lr": null,
+      "heads": 1,
+      "init_std": 0.02,
+      "layers": 2,
+      "min_lr_frac": 0.0,
+      "mom_warmup": 0.0,
+      "momentum": 0.95,
+      "muon_batch": 0,
+      "muon_mult": 1.0,
+      "muon_scale": "max",
+      "nesterov": 1,
+      "norm_lr": null,
+      "pad_vocab": 0,
+      "qk_norm": 1,
+      "repeat_shift": 0,
+      "res_alpha": 0.0,
+      "sched": "cos",
+      "seq": 64,
+      "seq_cycles": 8,
+      "seq_ramp": "geo",
+      "seq_start": 0,
+      "seq_warm": 0.0,
+      "skip_batches": 0,
+      "steps": 100,
+      "unigram_logit": 0,
+      "unique_offset": 0,
+      "unique_tokens": 0,
+      "warmup": 0.05,
+      "warmup_on": "all",
+      "warmup_steps": -1,
+      "wd": 0.0,
+      "zloss": 0.0
+     },
+     "curve": [
+      [
+       0.0038416,
+       6.00953
+      ],
+      [
+       0.00752954,
+       5.69316
+      ],
+      [
+       0.01475789,
+       5.3942
+      ],
+      [
+       0.02066105,
+       5.32036
+      ],
+      [
+       0.02892547,
+       5.29316
+      ],
+      [
+       0.04049565,
+       5.29997
+      ],
+      [
+       0.05669391,
+       5.37458
+      ],
+      [
+       0.11112007,
+       5.50397
+      ],
+      [
+       0.21779533,
+       5.79762
+      ],
+      [
+       0.42687885,
+       6.12338
+      ],
+      [
+       0.83668255,
+       6.13258
+      ],
+      [
+       1.63989781,
+       6.14561
+      ],
+      [
+       2.29585693,
+       6.19977
+      ],
+      [
+       3.2141997,
+       6.60068
+      ]
+     ]
+    },
+    {
+     "x": 16,
+     "best": 0.04187901804470387,
+     "edge": null,
+     "params": 41104,
+     "tokens": 102400,
+     "loss_min": 4.98742,
+     "held_out": false,
+     "key": {
+      "accum": 1,
+      "autocast": "none",
+      "batch": 16,
+      "contig": 0,
+      "d": 16,
+      "data": "fineweb_v1024",
+      "decay": 0.2,
+      "decay_shape": "linear",
+      "emb_lr": null,
+      "eval_seq": 0,
+      "eval_tokens": 16384,
+      "facts": 0,
+      "facts_end": 1.0,
+      "facts_kmax": 16,
+      "facts_per_bin": 64,
+      "facts_start": 0.0,
+      "ff_mult": 2.6666666666666665,
+      "head_lr": null,
+      "heads": 1,
+      "init_std": 0.02,
+      "layers": 2,
+      "min_lr_frac": 0.0,
+      "mom_warmup": 0.0,
+      "momentum": 0.95,
+      "muon_batch": 0,
+      "muon_mult": 1.0,
+      "muon_scale": "max",
+      "nesterov": 1,
+      "norm_lr": null,
+      "pad_vocab": 0,
+      "qk_norm": 1,
+      "repeat_shift": 0,
+      "res_alpha": 0.0,
+      "sched": "cos",
+      "seq": 64,
+      "seq_cycles": 8,
+      "seq_ramp": "geo",
+      "seq_start": 0,
+      "seq_warm": 0.0,
+      "skip_batches": 0,
+      "steps": 100,
+      "unigram_logit": 0,
+      "unique_offset": 0,
+      "unique_tokens": 0,
+      "warmup": 0.05,
+      "warmup_on": "all",
+      "warmup_steps": -1,
+      "wd": 0.0,
+      "zloss": 0.0
+     },
+     "curve": [
+      [
+       0.00752954,
+       5.4719
+      ],
+      [
+       0.01475789,
+       5.14373
+      ],
+      [
+       0.02892547,
+       5.0016
+      ],
+      [
+       0.04049565,
+       4.98742
+      ],
+      [
+       0.05669391,
+       4.99688
+      ],
+      [
+       0.07937148,
+       5.01776
+      ],
+      [
+       0.11112007,
+       5.06015
+      ],
+      [
+       0.21779533,
+       5.25847
+      ],
+      [
+       0.42687885,
+       5.97637
+      ],
+      [
+       0.5976304,
+       6.10921
+      ],
+      [
+       0.83668255,
+       6.1047
+      ],
+      [
+       1.63989781,
+       6.12861
+      ]
+     ]
+    },
+    {
+     "x": 32,
+     "best": 0.05589579041713888,
+     "edge": null,
+     "params": 41104,
+     "tokens": 204800,
+     "loss_min": 4.76791,
+     "held_out": false,
+     "key": {
+      "accum": 1,
+      "autocast": "none",
+      "batch": 32,
+      "contig": 0,
+      "d": 16,
+      "data": "fineweb_v1024",
+      "decay": 0.2,
+      "decay_shape": "linear",
+      "emb_lr": null,
+      "eval_seq": 0,
+      "eval_tokens": 16384,
+      "facts": 0,
+      "facts_end": 1.0,
+      "facts_kmax": 16,
+      "facts_per_bin": 64,
+      "facts_start": 0.0,
+      "ff_mult": 2.6666666666666665,
+      "head_lr": null,
+      "heads": 1,
+      "init_std": 0.02,
+      "layers": 2,
+      "min_lr_frac": 0.0,
+      "mom_warmup": 0.0,
+      "momentum": 0.95,
+      "muon_batch": 0,
+      "muon_mult": 1.0,
+      "muon_scale": "max",
+      "nesterov": 1,
+      "norm_lr": null,
+      "pad_vocab": 0,
+      "qk_norm": 1,
+      "repeat_shift": 0,
+      "res_alpha": 0.0,
+      "sched": "cos",
+      "seq": 64,
+      "seq_cycles": 8,
+      "seq_ramp": "geo",
+      "seq_start": 0,
+      "seq_warm": 0.0,
+      "skip_batches": 0,
+      "steps": 100,
+      "unigram_logit": 0,
+      "unique_offset": 0,
+      "unique_tokens": 0,
+      "warmup": 0.05,
+      "warmup_on": "all",
+      "warmup_steps": -1,
+      "wd": 0.0,
+      "zloss": 0.0
+     },
+     "curve": [
+      [
+       0.00752954,
+       5.2805
+      ],
+      [
+       0.01475789,
+       4.92525
+      ],
+      [
+       0.02892547,
+       4.79898
+      ],
+      [
+       0.04049565,
+       4.78334
+      ],
+      [
+       0.05669391,
+       4.76791
+      ],
+      [
+       0.07937148,
+       4.78618
+      ],
+      [
+       0.11112007,
+       4.78785
+      ],
+      [
+       0.21779533,
+       4.89216
+      ],
+      [
+       0.30491347,
+       5.15703
+      ],
+      [
+       0.42687885,
+       5.78595
+      ],
+      [
+       0.83668255,
+       6.10101
+      ]
+     ]
+    },
+    {
+     "x": 64,
+     "best": 0.06932013089305362,
+     "edge": null,
+     "params": 41104,
+     "tokens": 409600,
+     "loss_min": 4.65294,
+     "held_out": false,
+     "key": {
+      "accum": 1,
+      "autocast": "none",
+      "batch": 64,
+      "contig": 0,
+      "d": 16,
+      "data": "fineweb_v1024",
+      "decay": 0.2,
+      "decay_shape": "linear",
+      "emb_lr": null,
+      "eval_seq": 0,
+      "eval_tokens": 16384,
+      "facts": 0,
+      "facts_end": 1.0,
+      "facts_kmax": 16,
+      "facts_per_bin": 64,
+      "facts_start": 0.0,
+      "ff_mult": 2.6666666666666665,
+      "head_lr": null,
+      "heads": 1,
+      "init_std": 0.02,
+      "layers": 2,
+      "min_lr_frac": 0.0,
+      "mom_warmup": 0.0,
+      "momentum": 0.95,
+      "muon_batch": 0,
+      "muon_mult": 1.0,
+      "muon_scale": "max",
+      "nesterov": 1,
+      "norm_lr": null,
+      "pad_vocab": 0,
+      "qk_norm": 1,
+      "repeat_shift": 0,
+      "res_alpha": 0.0,
+      "sched": "cos",
+      "seq": 64,
+      "seq_cycles": 8,
+      "seq_ramp": "geo",
+      "seq_start": 0,
+      "seq_warm": 0.0,
+      "skip_batches": 0,
+      "steps": 100,
+      "unigram_logit": 0,
+      "unique_offset": 0,
+      "unique_tokens": 0,
+      "warmup": 0.05,
+      "warmup_on": "all",
+      "warmup_steps": -1,
+      "wd": 0.0,
+      "zloss": 0.0
+     },
+     "curve": [
+      [
+       0.00752954,
+       5.14012
+      ],
+      [
+       0.01475789,
+       4.78495
+      ],
+      [
+       0.02892547,
+       4.67133
+      ],
+      [
+       0.04049565,
+       4.65832
+      ],
+      [
+       0.05669391,
+       4.65431
+      ],
+      [
+       0.07937148,
+       4.65294
+      ],
+      [
+       0.11112007,
+       4.66561
+      ],
+      [
+       0.21779533,
+       4.69817
+      ],
+      [
+       0.42687885,
+       5.27855
+      ],
+      [
+       0.5976304,
+       5.9101
+      ],
+      [
+       0.83668255,
+       6.05622
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "key": {
+    "accum": 1,
+    "autocast": "none",
+    "contig": 0,
+    "d": 24,
+    "data": "fineweb_v1024",
+    "decay": 0.2,
+    "decay_shape": "linear",
+    "emb_lr": null,
+    "eval_seq": 0,
+    "eval_tokens": 16384,
+    "facts": 0,
+    "facts_end": 1.0,
+    "facts_kmax": 16,
+    "facts_per_bin": 64,
+    "facts_start": 0.0,
+    "ff_mult": 2.6666666666666665,
+    "head_lr": null,
+    "heads": 1,
+    "init_std": 0.02,
+    "layers": 2,
+    "min_lr_frac": 0.0,
+    "mom_warmup": 0.0,
+    "momentum": 0.95,
+    "muon_batch": 0,
+    "muon_mult": 1.0,
+    "muon_scale": "max",
+    "nesterov": 1,
+    "norm_lr": null,
+    "pad_vocab": 0,
+    "qk_norm": 1,
+    "repeat_shift": 0,
+    "res_alpha": 0.0,
+    "sched": "cos",
+    "seq": 64,
+    "seq_cycles": 8,
+    "seq_ramp": "geo",
+    "seq_start": 0,
+    "seq_warm": 0.0,
+    "skip_batches": 0,
+    "steps": 100,
+    "unigram_logit": 0,
+    "unique_offset": 0,
+    "unique_tokens": 0,
+    "warmup": 0.05,
+    "warmup_on": "all",
+    "warmup_steps": -1,
+    "wd": 0.0,
+    "zloss": 0.0
+   },
+   "anchor_x": 8,
+   "anchor_best": 0.022986994339441104,
+   "sweeps": [
+    {
+     "x": 4,
+     "best": 0.019824485864919292,
+     "edge": null,
+     "params": 63192,
+     "tokens": 25600,
+     "loss_min": 5.55571,
+     "held_out": false,
+     "key": {
+      "accum": 1,
+      "autocast": "none",
+      "batch": 4,
+      "contig": 0,
+      "d": 24,
+      "data": "fineweb_v1024",
+      "decay": 0.2,
+      "decay_shape": "linear",
+      "emb_lr": null,
+      "eval_seq": 0,
+      "eval_tokens": 16384,
+      "facts": 0,
+      "facts_end": 1.0,
+      "facts_kmax": 16,
+      "facts_per_bin": 64,
+      "facts_start": 0.0,
+      "ff_mult": 2.6666666666666665,
+      "head_lr": null,
+      "heads": 1,
+      "init_std": 0.02,
+      "layers": 2,
+      "min_lr_frac": 0.0,
+      "mom_warmup": 0.0,
+      "momentum": 0.95,
+      "muon_batch": 0,
+      "muon_mult": 1.0,
+      "muon_scale": "max",
+      "nesterov": 1,
+      "norm_lr": null,
+      "pad_vocab": 0,
+      "qk_norm": 1,
+      "repeat_shift": 0,
+      "res_alpha": 0.0,
+      "sched": "cos",
+      "seq": 64,
+      "seq_cycles": 8,
+      "seq_ramp": "geo",
+      "seq_start": 0,
+      "seq_warm": 0.0,
+      "skip_batches": 0,
+      "steps": 100,
+      "unigram_logit": 0,
+      "unique_offset": 0,
+      "unique_tokens": 0,
+      "warmup": 0.05,
+      "warmup_on": "all",
+      "warmup_steps": -1,
+      "wd": 0.0,
+      "zloss": 0.0
+     },
+     "curve": [
+      [
+       0.00196,
+       6.2036
+      ],
+      [
+       0.0038416,
+       6.03196
+      ],
+      [
+       0.00752954,
+       5.76872
+      ],
+      [
+       0.01054135,
+       5.65816
+      ],
+      [
+       0.01475789,
+       5.58256
+      ],
+      [
+       0.02066105,
+       5.55571
+      ],
+      [
+       0.02892547,
+       5.60005
+      ],
+      [
+       0.05669391,
+       5.73318
+      ],
+      [
+       0.11112007,
+       6.09279
+      ],
+      [
+       0.21779533,
+       6.13107
+      ],
+      [
+       0.42687885,
+       6.14504
+      ],
+      [
+       0.83668255,
+       6.15789
+      ],
+      [
+       1.63989781,
+       6.21049
+      ],
+      [
+       2.29585693,
+       6.36456
+      ],
+      [
+       3.2141997,
+       6.86448
+      ],
+      [
+       6.29983141,
+       8.35082
+      ]
+     ]
+    },
+    {
+     "x": 8,
+     "best": 0.022986994339441104,
+     "edge": null,
+     "params": 63192,
+     "tokens": 51200,
+     "loss_min": 5.21029,
+     "held_out": false,
+     "key": {
+      "accum": 1,
+      "autocast": "none",
+      "batch": 8,
+      "contig": 0,
+      "d": 24,
+      "data": "fineweb_v1024",
+      "decay": 0.2,
+      "decay_shape": "linear",
+      "emb_lr": null,
+      "eval_seq": 0,
+      "eval_tokens": 16384,
+      "facts": 0,
+      "facts_end": 1.0,
+      "facts_kmax": 16,
+      "facts_per_bin": 64,
+      "facts_start": 0.0,
+      "ff_mult": 2.6666666666666665,
+      "head_lr": null,
+      "heads": 1,
+      "init_std": 0.02,
+      "layers": 2,
+      "min_lr_frac": 0.0,
+      "mom_warmup": 0.0,
+      "momentum": 0.95,
+      "muon_batch": 0,
+      "muon_mult": 1.0,
+      "muon_scale": "max",
+      "nesterov": 1,
+      "norm_lr": null,
+      "pad_vocab": 0,
+      "qk_norm": 1,
+      "repeat_shift": 0,
+      "res_alpha": 0.0,
+      "sched": "cos",
+      "seq": 64,
+      "seq_cycles": 8,
+      "seq_ramp": "geo",
+      "seq_start": 0,
+      "seq_warm": 0.0,
+      "skip_batches": 0,
+      "steps": 100,
+      "unigram_logit": 0,
+      "unique_offset": 0,
+      "unique_tokens": 0,
+      "warmup": 0.05,
+      "warmup_on": "all",
+      "warmup_steps": -1,
+      "wd": 0.0,
+      "zloss": 0.0
+     },
+     "curve": [
+      [
+       0.0038416,
+       5.86547
+      ],
+      [
+       0.00752954,
+       5.51237
+      ],
+      [
+       0.01475789,
+       5.2608
+      ],
+      [
+       0.02066105,
+       5.21029
+      ],
+      [
+       0.02892547,
+       5.2216
+      ],
+      [
+       0.04049565,
+       5.2803
+      ],
+      [
+       0.05669391,
+       5.34282
+      ],
+      [
+       0.11112007,
+       5.49294
+      ],
+      [
+       0.21779533,
+       5.98229
+      ],
+      [
+       0.42687885,
+       6.12431
+      ],
+      [
+       0.83668255,
+       6.1403
+      ],
+      [
+       1.63989781,
+       6.1735
+      ],
+      [
+       2.29585693,
+       6.29162
+      ],
+      [
+       3.2141997,
+       6.53451
+      ]
+     ]
+    },
+    {
+     "x": 16,
+     "best": 0.028222831655551294,
+     "edge": null,
+     "params": 63192,
+     "tokens": 102400,
+     "loss_min": 4.88263,
+     "held_out": false,
+     "key": {
+      "accum": 1,
+      "autocast": "none",
+      "batch": 16,
+      "contig": 0,
+      "d": 24,
+      "data": "fineweb_v1024",
+      "decay": 0.2,
+      "decay_shape": "linear",
+      "emb_lr": null,
+      "eval_seq": 0,
+      "eval_tokens": 16384,
+      "facts": 0,
+      "facts_end": 1.0,
+      "facts_kmax": 16,
+      "facts_per_bin": 64,
+      "facts_start": 0.0,
+      "ff_mult": 2.6666666666666665,
+      "head_lr": null,
+      "heads": 1,
+      "init_std": 0.02,
+      "layers": 2,
+      "min_lr_frac": 0.0,
+      "mom_warmup": 0.0,
+      "momentum": 0.95,
+      "muon_batch": 0,
+      "muon_mult": 1.0,
+      "muon_scale": "max",
+      "nesterov": 1,
+      "norm_lr": null,
+      "pad_vocab": 0,
+      "qk_norm": 1,
+      "repeat_shift": 0,
+      "res_alpha": 0.0,
+      "sched": "cos",
+      "seq": 64,
+      "seq_cycles": 8,
+      "seq_ramp": "geo",
+      "seq_start": 0,
+      "seq_warm": 0.0,
+      "skip_batches": 0,
+      "steps": 100,
+      "unigram_logit": 0,
+      "unique_offset": 0,
+      "unique_tokens": 0,
+      "warmup": 0.05,
+      "warmup_on": "all",
+      "warmup_steps": -1,
+      "wd": 0.0,
+      "zloss": 0.0
+     },
+     "curve": [
+      [
+       0.0038416,
+       5.66995
+      ],
+      [
+       0.00752954,
+       5.2683
+      ],
+      [
+       0.01475789,
+       4.95036
+      ],
+      [
+       0.02066105,
+       4.89846
+      ],
+      [
+       0.02892547,
+       4.88263
+      ],
+      [
+       0.04049565,
+       4.90388
+      ],
+      [
+       0.05669391,
+       4.91057
+      ],
+      [
+       0.11112007,
+       5.01378
+      ],
+      [
+       0.21779533,
+       5.33948
+      ],
+      [
+       0.30491347,
+       6.07305
+      ],
+      [
+       0.42687885,
+       6.1078
+      ],
+      [
+       0.83668255,
+       6.09893
+      ]
+     ]
+    },
+    {
+     "x": 64,
+     "best": 0.0419099067905475,
+     "edge": null,
+     "params": 63192,
+     "tokens": 409600,
+     "loss_min": 4.53366,
+     "held_out": false,
+     "key": {
+      "accum": 1,
+      "autocast": "none",
+      "batch": 64,
+      "contig": 0,
+      "d": 24,
+      "data": "fineweb_v1024",
+      "decay": 0.2,
+      "decay_shape": "linear",
+      "emb_lr": null,
+      "eval_seq": 0,
+      "eval_tokens": 16384,
+      "facts": 0,
+      "facts_end": 1.0,
+      "facts_kmax": 16,
+      "facts_per_bin": 64,
+      "facts_start": 0.0,
+      "ff_mult": 2.6666666666666665,
+      "head_lr": null,
+      "heads": 1,
+      "init_std": 0.02,
+      "layers": 2,
+      "min_lr_frac": 0.0,
+      "mom_warmup": 0.0,
+      "momentum": 0.95,
+      "muon_batch": 0,
+      "muon_mult": 1.0,
+      "muon_scale": "max",
+      "nesterov": 1,
+      "norm_lr": null,
+      "pad_vocab": 0,
+      "qk_norm": 1,
+      "repeat_shift": 0,
+      "res_alpha": 0.0,
+      "sched": "cos",
+      "seq": 64,
+      "seq_cycles": 8,
+      "seq_ramp": "geo",
+      "seq_start": 0,
+      "seq_warm": 0.0,
+      "skip_batches": 0,
+      "steps": 100,
+      "unigram_logit": 0,
+      "unique_offset": 0,
+      "unique_tokens": 0,
+      "warmup": 0.05,
+      "warmup_on": "all",
+      "warmup_steps": -1,
+      "wd": 0.0,
+      "zloss": 0.0
+     },
+     "curve": [
+      [
+       0.00752954,
+       4.88512
+      ],
+      [
+       0.01475789,
+       4.59687
+      ],
+      [
+       0.02892547,
+       4.54021
+      ],
+      [
+       0.04049565,
+       4.53366
+      ],
+      [
+       0.05669391,
+       4.53799
+      ],
+      [
+       0.07937148,
+       4.53786
+      ],
+      [
+       0.11112007,
+       4.55022
+      ],
+      [
+       0.21779533,
+       4.62599
+      ],
+      [
+       0.30491347,
+       4.71382
+      ],
+      [
+       0.42687885,
+       5.64493
+      ],
+      [
+       0.83668255,
+       6.08038
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "key": {
+    "accum": 1,
+    "autocast": "none",
+    "contig": 0,
+    "d": 48,
+    "data": "fineweb_v1024",
+    "decay": 0.2,
+    "decay_shape": "linear",
+    "emb_lr": null,
+    "eval_seq": 0,
+    "eval_tokens": 16384,
+    "facts": 0,
+    "facts_end": 1.0,
+    "facts_kmax": 16,
+    "facts_per_bin": 64,
+    "facts_start": 0.0,
+    "ff_mult": 2.6666666666666665,
+    "head_lr": null,
+    "heads": 1,
+    "init_std": 0.02,
+    "layers": 2,
+    "min_lr_frac": 0.0,
+    "mom_warmup": 0.0,
+    "momentum": 0.95,
+    "muon_batch": 0,
+    "muon_mult": 1.0,
+    "muon_scale": "max",
+    "nesterov": 1,
+    "norm_lr": null,
+    "pad_vocab": 0,
+    "qk_norm": 1,
+    "repeat_shift": 0,
+    "res_alpha": 0.0,
+    "sched": "cos",
+    "seq": 64,
+    "seq_cycles": 8,
+    "seq_ramp": "geo",
+    "seq_start": 0,
+    "seq_warm": 0.0,
+    "skip_batches": 0,
+    "steps": 100,
+    "unigram_logit": 0,
+    "unique_offset": 0,
+    "unique_tokens": 0,
+    "warmup": 0.05,
+    "warmup_on": "all",
+    "warmup_steps": -1,
+    "wd": 0.0,
+    "zloss": 0.0
+   },
+   "anchor_x": 8,
+   "anchor_best": 0.014044313574694219,
+   "sweeps": [
+    {
+     "x": 4,
+     "best": 0.011688686947096284,
+     "edge": null,
+     "params": 154032,
+     "tokens": 25600,
+     "loss_min": 5.49579,
+     "held_out": false,
+     "key": {
+      "accum": 1,
+      "autocast": "none",
+      "batch": 4,
+      "contig": 0,
+      "d": 48,
+      "data": "fineweb_v1024",
+      "decay": 0.2,
+      "decay_shape": "linear",
+      "emb_lr": null,
+      "eval_seq": 0,
+      "eval_tokens": 16384,
+      "facts": 0,
+      "facts_end": 1.0,
+      "facts_kmax": 16,
+      "facts_per_bin": 64,
+      "facts_start": 0.0,
+      "ff_mult": 2.6666666666666665,
+      "head_lr": null,
+      "heads": 1,
+      "init_std": 0.02,
+      "layers": 2,
+      "min_lr_frac": 0.0,
+      "mom_warmup": 0.0,
+      "momentum": 0.95,
+      "muon_batch": 0,
+      "muon_mult": 1.0,
+      "muon_scale": "max",
+      "nesterov": 1,
+      "norm_lr": null,
+      "pad_vocab": 0,
+      "qk_norm": 1,
+      "repeat_shift": 0,
+      "res_alpha": 0.0,
+      "sched": "cos",
+      "seq": 64,
+      "seq_cycles": 8,
+      "seq_ramp": "geo",
+      "seq_start": 0,
+      "seq_warm": 0.0,
+      "skip_batches": 0,
+      "steps": 100,
+      "unigram_logit": 0,
+      "unique_offset": 0,
+      "unique_tokens": 0,
+      "warmup": 0.05,
+      "warmup_on": "all",
+      "warmup_steps": -1,
+      "wd": 0.0,
+      "zloss": 0.0
+     },
+     "curve": [
+      [
+       0.00196,
+       6.05595
+      ],
+      [
+       0.0038416,
+       5.82518
+      ],
+      [
+       0.00752954,
+       5.56648
+      ],
+      [
+       0.01054135,
+       5.49579
+      ],
+      [
+       0.01475789,
+       5.51269
+      ],
+      [
+       0.02066105,
+       5.53495
+      ],
+      [
+       0.02892547,
+       5.58048
+      ],
+      [
+       0.05669391,
+       5.80498
+      ],
+      [
+       0.11112007,
+       6.08221
+      ],
+      [
+       0.21779533,
+       6.13424
+      ],
+      [
+       0.42687885,
+       6.14438
+      ],
+      [
+       0.83668255,
+       6.15405
+      ],
+      [
+       1.63989781,
+       6.33472
+      ],
+      [
+       2.29585693,
+       6.62663
+      ],
+      [
+       3.2141997,
+       7.69475
+      ]
+     ]
+    },
+    {
+     "x": 8,
+     "best": 0.014044313574694219,
+     "edge": null,
+     "params": 154032,
+     "tokens": 51200,
+     "loss_min": 5.10851,
+     "held_out": false,
+     "key": {
+      "accum": 1,
+      "autocast": "none",
+      "batch": 8,
+      "contig": 0,
+      "d": 48,
+      "data": "fineweb_v1024",
+      "decay": 0.2,
+      "decay_shape": "linear",
+      "emb_lr": null,
+      "eval_seq": 0,
+      "eval_tokens": 16384,
+      "facts": 0,
+      "facts_end": 1.0,
+      "facts_kmax": 16,
+      "facts_per_bin": 64,
+      "facts_start": 0.0,
+      "ff_mult": 2.6666666666666665,
+      "head_lr": null,
+      "heads": 1,
+      "init_std": 0.02,
+      "layers": 2,
+      "min_lr_frac": 0.0,
+      "mom_warmup": 0.0,
+      "momentum": 0.95,
+      "muon_batch": 0,
+      "muon_mult": 1.0,
+      "muon_scale": "max",
+      "nesterov": 1,
+      "norm_lr": null,
+      "pad_vocab": 0,
+      "qk_norm": 1,
+      "repeat_shift": 0,
+      "res_alpha": 0.0,
+      "sched": "cos",
+      "seq": 64,
+      "seq_cycles": 8,
+      "seq_ramp": "geo",
+      "seq_start": 0,
+      "seq_warm": 0.0,
+      "skip_batches": 0,
+      "steps": 100,
+      "unigram_logit": 0,
+      "unique_offset": 0,
+      "unique_tokens": 0,
+      "warmup": 0.05,
+      "warmup_on": "all",
+      "warmup_steps": -1,
+      "wd": 0.0,
+      "zloss": 0.0
+     },
+     "curve": [
+      [
+       0.00196,
+       5.92046
+      ],
+      [
+       0.0038416,
+       5.55813
+      ],
+      [
+       0.00752954,
+       5.23576
+      ],
+      [
+       0.01054135,
+       5.13321
+      ],
+      [
+       0.01475789,
+       5.10851
+      ],
+      [
+       0.02066105,
+       5.15384
+      ],
+      [
+       0.02892547,
+       5.19688
+      ],
+      [
+       0.05669391,
+       5.29327
+      ],
+      [
+       0.11112007,
+       5.66109
+      ],
+      [
+       0.21779533,
+       6.07312
+      ],
+      [
+       0.30491347,
+       6.12902
+      ],
+      [
+       0.42687885,
+       6.13198
+      ],
+      [
+       0.83668255,
+       6.15657
+      ]
+     ]
+    },
+    {
+     "x": 16,
+     "best": 0.017039161145302337,
+     "edge": null,
+     "params": 154032,
+     "tokens": 102400,
+     "loss_min": 4.76626,
+     "held_out": false,
+     "key": {
+      "accum": 1,
+      "autocast": "none",
+      "batch": 16,
+      "contig": 0,
+      "d": 48,
+      "data": "fineweb_v1024",
+      "decay": 0.2,
+      "decay_shape": "linear",
+      "emb_lr": null,
+      "eval_seq": 0,
+      "eval_tokens": 16384,
+      "facts": 0,
+      "facts_end": 1.0,
+      "facts_kmax": 16,
+      "facts_per_bin": 64,
+      "facts_start": 0.0,
+      "ff_mult": 2.6666666666666665,
+      "head_lr": null,
+      "heads": 1,
+      "init_std": 0.02,
+      "layers": 2,
+      "min_lr_frac": 0.0,
+      "mom_warmup": 0.0,
+      "momentum": 0.95,
+      "muon_batch": 0,
+      "muon_mult": 1.0,
+      "muon_scale": "max",
+      "nesterov": 1,
+      "norm_lr": null,
+      "pad_vocab": 0,
+      "qk_norm": 1,
+      "repeat_shift": 0,
+      "res_alpha": 0.0,
+      "sched": "cos",
+      "seq": 64,
+      "seq_cycles": 8,
+      "seq_ramp": "geo",
+      "seq_start": 0,
+      "seq_warm": 0.0,
+      "skip_batches": 0,
+      "steps": 100,
+      "unigram_logit": 0,
+      "unique_offset": 0,
+      "unique_tokens": 0,
+      "warmup": 0.05,
+      "warmup_on": "all",
+      "warmup_steps": -1,
+      "wd": 0.0,
+      "zloss": 0.0
+     },
+     "curve": [
+      [
+       0.00196,
+       5.75029
+      ],
+      [
+       0.0038416,
+       5.31351
+      ],
+      [
+       0.00752954,
+       4.94362
+      ],
+      [
+       0.01054135,
+       4.81503
+      ],
+      [
+       0.01475789,
+       4.76626
+      ],
+      [
+       0.02066105,
+       4.77009
+      ],
+      [
+       0.02892547,
+       4.78989
+      ],
+      [
+       0.05669391,
+       4.87428
+      ],
+      [
+       0.11112007,
+       5.08447
+      ],
+      [
+       0.21779533,
+       5.68025
+      ],
+      [
+       0.30491347,
+       5.75709
+      ],
+      [
+       0.42687885,
+       6.11565
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "rules": [
+  {
+   "name": "linear",
+   "cite": "Goyal et al. 2017",
+   "arxiv": "1706.02677",
+   "ref": "Goyal, P., Doll\u00e1r, P., Girshick, R., Noordhuis, P., Wesolowski, L., Kyrola, A., Tulloch, A., Jia, Y., and He, K. Accurate, large minibatch SGD: Training ImageNet in 1 hour. arXiv:1706.02677, 2017.",
+   "about": "double the batch, double the learning rate (SGD)",
+   "predict": "A*x/x0",
+   "per_sweep": [
+    {
+     "x": 2,
+     "pred": 0.0024290207793169214,
+     "regret": 0.11187,
+     "outside": false,
+     "held_out": false,
+     "log10_err": -0.3616,
+     "anchor": false
+    },
+    {
+     "x": 4,
+     "pred": 0.004858041558633843,
+     "regret": 0.05029,
+     "outside": false,
+     "held_out": false,
+     "log10_err": -0.2288,
+     "anchor": false
+    },
+    {
+     "x": 8,
+     "pred": 0.009716083117267686,
+     "regret": 0.00126,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.0,
+     "anchor": true
+    },
+    {
+     "x": 16,
+     "pred": 0.01943216623453537,
+     "regret": 0.03543,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.2411,
+     "anchor": false
+    },
+    {
+     "x": 32,
+     "pred": 0.03886433246907074,
+     "regret": 0.06894,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.4645,
+     "anchor": false
+    },
+    {
+     "x": 64,
+     "pred": 0.07772866493814148,
+     "regret": 0.08652,
+     "outside": true,
+     "held_out": false,
+     "log10_err": 0.8605,
+     "anchor": false
+    },
+    {
+     "x": 2,
+     "pred": 0.0065262658842821985,
+     "regret": 0.0735,
+     "outside": false,
+     "held_out": false,
+     "log10_err": -0.2766,
+     "anchor": false
+    },
+    {
+     "x": 4,
+     "pred": 0.013052531768564397,
+     "regret": 0.01515,
+     "outside": false,
+     "held_out": false,
+     "log10_err": -0.1011,
+     "anchor": false
+    },
+    {
+     "x": 8,
+     "pred": 0.026105063537128794,
+     "regret": 0.0048,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.0,
+     "anchor": true
+    },
+    {
+     "x": 16,
+     "pred": 0.05221012707425759,
+     "regret": 0.0462,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.3368,
+     "anchor": false
+    },
+    {
+     "x": 32,
+     "pred": 0.10442025414851518,
+     "regret": 0.03586,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.6002,
+     "anchor": false
+    },
+    {
+     "x": 64,
+     "pred": 0.20884050829703035,
+     "regret": 0.01653,
+     "outside": true,
+     "held_out": false,
+     "log10_err": 0.6177,
+     "anchor": false
+    },
+    {
+     "x": 2,
+     "pred": 0.0030850759322408458,
+     "regret": 0.14173,
+     "outside": false,
+     "held_out": false,
+     "log10_err": -0.427,
+     "anchor": false
+    },
+    {
+     "x": 4,
+     "pred": 0.0061701518644816915,
+     "regret": 0.08895,
+     "outside": false,
+     "held_out": false,
+     "log10_err": -0.2387,
+     "anchor": false
+    },
+    {
+     "x": 8,
+     "pred": 0.012340303728963383,
+     "regret": 0.00083,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.0,
+     "anchor": true
+    },
+    {
+     "x": 16,
+     "pred": 0.024680607457926766,
+     "regret": 0.04502,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.2077,
+     "anchor": false
+    },
+    {
+     "x": 32,
+     "pred": 0.04936121491585353,
+     "regret": 0.05609,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.5115,
+     "anchor": false
+    },
+    {
+     "x": 64,
+     "pred": 0.09872242983170706,
+     "regret": 0.08815,
+     "outside": true,
+     "held_out": false,
+     "log10_err": 0.7273,
+     "anchor": false
+    },
+    {
+     "x": 2,
+     "pred": 0.002277281769560629,
+     "regret": 0.02956,
+     "outside": true,
+     "held_out": false,
+     "log10_err": -0.2298,
+     "anchor": false
+    },
+    {
+     "x": 4,
+     "pred": 0.004554563539121258,
+     "regret": 0.0604,
+     "outside": false,
+     "held_out": false,
+     "log10_err": -0.1679,
+     "anchor": false
+    },
+    {
+     "x": 8,
+     "pred": 0.009109127078242516,
+     "regret": 0.00235,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.0,
+     "anchor": true
+    },
+    {
+     "x": 16,
+     "pred": 0.018218254156485033,
+     "regret": 0.03605,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.3734,
+     "anchor": false
+    },
+    {
+     "x": 32,
+     "pred": 0.036436508312970066,
+     "regret": 0.0801,
+     "outside": true,
+     "held_out": false,
+     "log10_err": 0.6336,
+     "anchor": false
+    },
+    {
+     "x": 64,
+     "pred": 0.07287301662594013,
+     "regret": 0.11403,
+     "outside": true,
+     "held_out": false,
+     "log10_err": 0.8061,
+     "anchor": false
+    },
+    {
+     "x": 4,
+     "pred": 0.01599758470648912,
+     "regret": 0.03137,
+     "outside": false,
+     "held_out": false,
+     "log10_err": -0.1677,
+     "anchor": false
+    },
+    {
+     "x": 8,
+     "pred": 0.03199516941297824,
+     "regret": 0.00204,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.0,
+     "anchor": true
+    },
+    {
+     "x": 16,
+     "pred": 0.06399033882595648,
+     "regret": 0.01697,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.1841,
+     "anchor": false
+    },
+    {
+     "x": 32,
+     "pred": 0.12798067765191296,
+     "regret": 0.04184,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.3598,
+     "anchor": false
+    },
+    {
+     "x": 64,
+     "pred": 0.2559613553038259,
+     "regret": 0.18449,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.5673,
+     "anchor": false
+    },
+    {
+     "x": 4,
+     "pred": 0.011493497169720552,
+     "regret": 0.08302,
+     "outside": false,
+     "held_out": false,
+     "log10_err": -0.2367,
+     "anchor": false
+    },
+    {
+     "x": 8,
+     "pred": 0.022986994339441104,
+     "regret": 0.00359,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.0,
+     "anchor": true
+    },
+    {
+     "x": 16,
+     "pred": 0.04597398867888221,
+     "regret": 0.02377,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.2119,
+     "anchor": false
+    },
+    {
+     "x": 64,
+     "pred": 0.18389595471552883,
+     "regret": 0.07328,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.6423,
+     "anchor": false
+    },
+    {
+     "x": 4,
+     "pred": 0.007022156787347109,
+     "regret": 0.09751,
+     "outside": false,
+     "held_out": false,
+     "log10_err": -0.2213,
+     "anchor": false
+    },
+    {
+     "x": 8,
+     "pred": 0.014044313574694219,
+     "regret": 0.00364,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.0,
+     "anchor": true
+    },
+    {
+     "x": 16,
+     "pred": 0.028088627149388437,
+     "regret": 0.0219,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.2171,
+     "anchor": false
+    }
+   ],
+   "mean": 0.06395,
+   "mean_heldout": null,
+   "n_outside": 6,
+   "by_x": {
+    "2": {
+     "regret": 0.08916,
+     "outside": true
+    },
+    "4": {
+     "regret": 0.06096,
+     "outside": false
+    },
+    "8": {
+     "regret": 0.00264,
+     "outside": false
+    },
+    "16": {
+     "regret": 0.03219,
+     "outside": false
+    },
+    "32": {
+     "regret": 0.05657,
+     "outside": true
+    },
+    "64": {
+     "regret": 0.09383,
+     "outside": true
+    }
+   }
+  },
+  {
+   "name": "square root",
+   "cite": "Malladi et al. 2022",
+   "arxiv": "2205.10287",
+   "ref": "Malladi, S., Lyu, K., Panigrahi, A., and Arora, S. On the SDEs and scaling rules for adaptive gradient algorithms. NeurIPS 2022. arXiv:2205.10287.",
+   "about": "double the batch, raise the learning rate 1.41x (Adam)",
+   "predict": "A*(x/x0)**0.5",
+   "per_sweep": [
+    {
+     "x": 2,
+     "pred": 0.004858041558633843,
+     "regret": 0.01227,
+     "outside": false,
+     "held_out": false,
+     "log10_err": -0.0605,
+     "anchor": false
+    },
+    {
+     "x": 4,
+     "pred": 0.0068703082587921105,
+     "regret": 0.00713,
+     "outside": false,
+     "held_out": false,
+     "log10_err": -0.0783,
+     "anchor": false
+    },
+    {
+     "x": 8,
+     "pred": 0.009716083117267686,
+     "regret": 0.00126,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.0,
+     "anchor": true
+    },
+    {
+     "x": 16,
+     "pred": 0.013740616517584221,
+     "regret": 0.01473,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.0906,
+     "anchor": false
+    },
+    {
+     "x": 32,
+     "pred": 0.01943216623453537,
+     "regret": 0.01937,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.1634,
+     "anchor": false
+    },
+    {
+     "x": 64,
+     "pred": 0.027481233035168442,
+     "regret": 0.05207,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.409,
+     "anchor": false
+    },
+    {
+     "x": 2,
+     "pred": 0.013052531768564397,
+     "regret": 0.00081,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.0245,
+     "anchor": false
+    },
+    {
+     "x": 4,
+     "pred": 0.018459067450409452,
+     "regret": 0.00577,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.0494,
+     "anchor": false
+    },
+    {
+     "x": 8,
+     "pred": 0.026105063537128794,
+     "regret": 0.0048,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.0,
+     "anchor": true
+    },
+    {
+     "x": 16,
+     "pred": 0.036918134900818904,
+     "regret": 0.02192,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.1863,
+     "anchor": false
+    },
+    {
+     "x": 32,
+     "pred": 0.05221012707425759,
+     "regret": 0.02274,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.2991,
+     "anchor": false
+    },
+    {
+     "x": 64,
+     "pred": 0.07383626980163781,
+     "regret": 0.01298,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.1662,
+     "anchor": false
+    },
+    {
+     "x": 2,
+     "pred": 0.0061701518644816915,
+     "regret": 0.02536,
+     "outside": false,
+     "held_out": false,
+     "log10_err": -0.1259,
+     "anchor": false
+    },
+    {
+     "x": 4,
+     "pred": 0.008725912448651648,
+     "regret": 0.0154,
+     "outside": false,
+     "held_out": false,
+     "log10_err": -0.0882,
+     "anchor": false
+    },
+    {
+     "x": 8,
+     "pred": 0.012340303728963383,
+     "regret": 0.00083,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.0,
+     "anchor": true
+    },
+    {
+     "x": 16,
+     "pred": 0.017451824897303295,
+     "regret": 0.00863,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.0572,
+     "anchor": false
+    },
+    {
+     "x": 32,
+     "pred": 0.024680607457926766,
+     "regret": 0.01873,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.2104,
+     "anchor": false
+    },
+    {
+     "x": 64,
+     "pred": 0.03490364979460659,
+     "regret": 0.04961,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.2758,
+     "anchor": false
+    },
+    {
+     "x": 2,
+     "pred": 0.004554563539121258,
+     "regret": 0.01388,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.0712,
+     "anchor": false
+    },
+    {
+     "x": 4,
+     "pred": 0.006441125527715286,
+     "regret": 0.01135,
+     "outside": false,
+     "held_out": false,
+     "log10_err": -0.0174,
+     "anchor": false
+    },
+    {
+     "x": 8,
+     "pred": 0.009109127078242516,
+     "regret": 0.00235,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.0,
+     "anchor": true
+    },
+    {
+     "x": 16,
+     "pred": 0.012882251055430572,
+     "regret": 0.022,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.2229,
+     "anchor": false
+    },
+    {
+     "x": 32,
+     "pred": 0.018218254156485033,
+     "regret": 0.03915,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.3325,
+     "anchor": false
+    },
+    {
+     "x": 64,
+     "pred": 0.025764502110861145,
+     "regret": 0.09874,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.3545,
+     "anchor": false
+    },
+    {
+     "x": 4,
+     "pred": 0.022624001257129323,
+     "regret": 0.00142,
+     "outside": false,
+     "held_out": false,
+     "log10_err": -0.0172,
+     "anchor": false
+    },
+    {
+     "x": 8,
+     "pred": 0.03199516941297824,
+     "regret": 0.00204,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.0,
+     "anchor": true
+    },
+    {
+     "x": 16,
+     "pred": 0.045248002514258645,
+     "regret": 0.00312,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.0336,
+     "anchor": false
+    },
+    {
+     "x": 32,
+     "pred": 0.06399033882595648,
+     "regret": 0.00657,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.0587,
+     "anchor": false
+    },
+    {
+     "x": 64,
+     "pred": 0.09049600502851729,
+     "regret": 0.00494,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.1158,
+     "anchor": false
+    },
+    {
+     "x": 4,
+     "pred": 0.01625425957651559,
+     "regret": 0.01914,
+     "outside": false,
+     "held_out": false,
+     "log10_err": -0.0862,
+     "anchor": false
+    },
+    {
+     "x": 8,
+     "pred": 0.022986994339441104,
+     "regret": 0.00359,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.0,
+     "anchor": true
+    },
+    {
+     "x": 16,
+     "pred": 0.03250851915303118,
+     "regret": 0.00738,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.0614,
+     "anchor": false
+    },
+    {
+     "x": 64,
+     "pred": 0.06501703830606236,
+     "regret": 0.00428,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.1907,
+     "anchor": false
+    },
+    {
+     "x": 4,
+     "pred": 0.009930829365776564,
+     "regret": 0.01253,
+     "outside": false,
+     "held_out": false,
+     "log10_err": -0.0708,
+     "anchor": false
+    },
+    {
+     "x": 8,
+     "pred": 0.014044313574694219,
+     "regret": 0.00364,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.0,
+     "anchor": true
+    },
+    {
+     "x": 16,
+     "pred": 0.019861658731553128,
+     "regret": 0.00338,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.0666,
+     "anchor": false
+    }
+   ],
+   "mean": 0.01846,
+   "mean_heldout": null,
+   "n_outside": 0,
+   "by_x": {
+    "2": {
+     "regret": 0.01308,
+     "outside": false
+    },
+    "4": {
+     "regret": 0.01039,
+     "outside": false
+    },
+    "8": {
+     "regret": 0.00264,
+     "outside": false
+    },
+    "16": {
+     "regret": 0.01159,
+     "outside": false
+    },
+    "32": {
+     "regret": 0.02131,
+     "outside": false
+    },
+    "64": {
+     "regret": 0.0371,
+     "outside": false
+    }
+   }
+  },
+  {
+   "name": "no change",
+   "cite": "Shulgin et al. 2026",
+   "arxiv": "2603.15958",
+   "ref": "Shulgin, E., von R\u00fctte, D., Zhang, T., Ajroldi, N., Sch\u00f6lkopf, B., and Orvieto, A. Deriving hyperparameter scaling laws via modern optimization theory. arXiv:2603.15958, 2026.",
+   "about": "theory covering Muon with fixed momentum: at a fixed step count the best learning rate does not depend on batch",
+   "predict": "A",
+   "per_sweep": [
+    {
+     "x": 2,
+     "pred": 0.009716083117267686,
+     "regret": 0.02567,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.2405,
+     "anchor": false
+    },
+    {
+     "x": 4,
+     "pred": 0.009716083117267686,
+     "regret": 0.00615,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.0722,
+     "anchor": false
+    },
+    {
+     "x": 8,
+     "pred": 0.009716083117267686,
+     "regret": 0.00126,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.0,
+     "anchor": true
+    },
+    {
+     "x": 16,
+     "pred": 0.009716083117267686,
+     "regret": 0.00911,
+     "outside": false,
+     "held_out": false,
+     "log10_err": -0.0599,
+     "anchor": false
+    },
+    {
+     "x": 32,
+     "pred": 0.009716083117267686,
+     "regret": 0.01385,
+     "outside": false,
+     "held_out": false,
+     "log10_err": -0.1376,
+     "anchor": false
+    },
+    {
+     "x": 64,
+     "pred": 0.009716083117267686,
+     "regret": 0.00472,
+     "outside": false,
+     "held_out": false,
+     "log10_err": -0.0426,
+     "anchor": false
+    },
+    {
+     "x": 2,
+     "pred": 0.026105063537128794,
+     "regret": 0.05662,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.3255,
+     "anchor": false
+    },
+    {
+     "x": 4,
+     "pred": 0.026105063537128794,
+     "regret": 0.04345,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.1999,
+     "anchor": false
+    },
+    {
+     "x": 8,
+     "pred": 0.026105063537128794,
+     "regret": 0.0048,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.0,
+     "anchor": true
+    },
+    {
+     "x": 16,
+     "pred": 0.026105063537128794,
+     "regret": 0.00091,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.0358,
+     "anchor": false
+    },
+    {
+     "x": 32,
+     "pred": 0.026105063537128794,
+     "regret": 0.00136,
+     "outside": false,
+     "held_out": false,
+     "log10_err": -0.0019,
+     "anchor": false
+    },
+    {
+     "x": 64,
+     "pred": 0.026105063537128794,
+     "regret": 0.00797,
+     "outside": false,
+     "held_out": false,
+     "log10_err": -0.2854,
+     "anchor": false
+    },
+    {
+     "x": 2,
+     "pred": 0.012340303728963383,
+     "regret": 0.01825,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.1751,
+     "anchor": false
+    },
+    {
+     "x": 4,
+     "pred": 0.012340303728963383,
+     "regret": 0.01085,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.0623,
+     "anchor": false
+    },
+    {
+     "x": 8,
+     "pred": 0.012340303728963383,
+     "regret": 0.00083,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.0,
+     "anchor": true
+    },
+    {
+     "x": 16,
+     "pred": 0.012340303728963383,
+     "regret": 0.01423,
+     "outside": false,
+     "held_out": false,
+     "log10_err": -0.0934,
+     "anchor": false
+    },
+    {
+     "x": 32,
+     "pred": 0.012340303728963383,
+     "regret": 0.0078,
+     "outside": false,
+     "held_out": false,
+     "log10_err": -0.0906,
+     "anchor": false
+    },
+    {
+     "x": 64,
+     "pred": 0.012340303728963383,
+     "regret": 0.01793,
+     "outside": false,
+     "held_out": false,
+     "log10_err": -0.1757,
+     "anchor": false
+    },
+    {
+     "x": 2,
+     "pred": 0.009109127078242516,
+     "regret": 0.10192,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.3722,
+     "anchor": false
+    },
+    {
+     "x": 4,
+     "pred": 0.009109127078242516,
+     "regret": 0.07541,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.1331,
+     "anchor": false
+    },
+    {
+     "x": 8,
+     "pred": 0.009109127078242516,
+     "regret": 0.00235,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.0,
+     "anchor": true
+    },
+    {
+     "x": 16,
+     "pred": 0.009109127078242516,
+     "regret": 0.01103,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.0724,
+     "anchor": false
+    },
+    {
+     "x": 32,
+     "pred": 0.009109127078242516,
+     "regret": 0.00335,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.0315,
+     "anchor": false
+    },
+    {
+     "x": 64,
+     "pred": 0.009109127078242516,
+     "regret": 0.00743,
+     "outside": false,
+     "held_out": false,
+     "log10_err": -0.097,
+     "anchor": false
+    },
+    {
+     "x": 4,
+     "pred": 0.03199516941297824,
+     "regret": 0.02066,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.1334,
+     "anchor": false
+    },
+    {
+     "x": 8,
+     "pred": 0.03199516941297824,
+     "regret": 0.00204,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.0,
+     "anchor": true
+    },
+    {
+     "x": 16,
+     "pred": 0.03199516941297824,
+     "regret": 0.00993,
+     "outside": false,
+     "held_out": false,
+     "log10_err": -0.1169,
+     "anchor": false
+    },
+    {
+     "x": 32,
+     "pred": 0.03199516941297824,
+     "regret": 0.02638,
+     "outside": false,
+     "held_out": false,
+     "log10_err": -0.2423,
+     "anchor": false
+    },
+    {
+     "x": 64,
+     "pred": 0.03199516941297824,
+     "regret": 0.01449,
+     "outside": false,
+     "held_out": false,
+     "log10_err": -0.3358,
+     "anchor": false
+    },
+    {
+     "x": 4,
+     "pred": 0.022986994339441104,
+     "regret": 0.01406,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.0643,
+     "anchor": false
+    },
+    {
+     "x": 8,
+     "pred": 0.022986994339441104,
+     "regret": 0.00359,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.0,
+     "anchor": true
+    },
+    {
+     "x": 16,
+     "pred": 0.022986994339441104,
+     "regret": 0.01081,
+     "outside": false,
+     "held_out": false,
+     "log10_err": -0.0891,
+     "anchor": false
+    },
+    {
+     "x": 64,
+     "pred": 0.022986994339441104,
+     "regret": 0.0259,
+     "outside": false,
+     "held_out": false,
+     "log10_err": -0.2608,
+     "anchor": false
+    },
+    {
+     "x": 4,
+     "pred": 0.014044313574694219,
+     "regret": 0.01441,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.0797,
+     "anchor": false
+    },
+    {
+     "x": 8,
+     "pred": 0.014044313574694219,
+     "regret": 0.00364,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.0,
+     "anchor": true
+    },
+    {
+     "x": 16,
+     "pred": 0.014044313574694219,
+     "regret": 0.00718,
+     "outside": false,
+     "held_out": false,
+     "log10_err": -0.0839,
+     "anchor": false
+    }
+   ],
+   "mean": 0.02006,
+   "mean_heldout": null,
+   "n_outside": 0,
+   "by_x": {
+    "2": {
+     "regret": 0.05062,
+     "outside": false
+    },
+    "4": {
+     "regret": 0.02643,
+     "outside": false
+    },
+    "8": {
+     "regret": 0.00264,
+     "outside": false
+    },
+    "16": {
+     "regret": 0.00903,
+     "outside": false
+    },
+    "32": {
+     "regret": 0.01055,
+     "outside": false
+    },
+    "64": {
+     "regret": 0.01307,
+     "outside": false
+    }
+   }
+  },
+  {
+   "name": "token horizon",
+   "cite": "Bjorck et al. 2024",
+   "arxiv": "2409.19913",
+   "ref": "Bjorck, J., Benhaim, A., Chaudhary, V., Wei, F., and Song, X. Scaling optimal LR across token horizons. ICLR 2025. arXiv:2409.19913.",
+   "about": "best learning rate falls as tokens^-0.32 (Adam); at fixed steps more batch means more tokens, so batch^-0.32",
+   "predict": "A*(x/x0)**-0.32",
+   "per_sweep": [
+    {
+     "x": 2,
+     "pred": 0.015140855636024712,
+     "regret": 0.11026,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.4332,
+     "anchor": false
+    },
+    {
+     "x": 4,
+     "pred": 0.012128883370952455,
+     "regret": 0.0055,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.1685,
+     "anchor": false
+    },
+    {
+     "x": 8,
+     "pred": 0.009716083117267686,
+     "regret": 0.00126,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.0,
+     "anchor": true
+    },
+    {
+     "x": 16,
+     "pred": 0.007783261513400219,
+     "regret": 0.03388,
+     "outside": false,
+     "held_out": false,
+     "log10_err": -0.1562,
+     "anchor": false
+    },
+    {
+     "x": 32,
+     "pred": 0.00623493634778753,
+     "regret": 0.06995,
+     "outside": false,
+     "held_out": false,
+     "log10_err": -0.3303,
+     "anchor": false
+    },
+    {
+     "x": 64,
+     "pred": 0.004994619696901242,
+     "regret": 0.08991,
+     "outside": true,
+     "held_out": false,
+     "log10_err": -0.3315,
+     "anchor": false
+    },
+    {
+     "x": 2,
+     "pred": 0.0406802817158352,
+     "regret": 0.15303,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.5182,
+     "anchor": false
+    },
+    {
+     "x": 4,
+     "pred": 0.03258774829441544,
+     "regret": 0.08357,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.2962,
+     "anchor": false
+    },
+    {
+     "x": 8,
+     "pred": 0.026105063537128794,
+     "regret": 0.0048,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.0,
+     "anchor": true
+    },
+    {
+     "x": 16,
+     "pred": 0.02091198005215707,
+     "regret": 5e-05,
+     "outside": false,
+     "held_out": false,
+     "log10_err": -0.0606,
+     "anchor": false
+    },
+    {
+     "x": 32,
+     "pred": 0.016751957300538082,
+     "regret": 0.02072,
+     "outside": false,
+     "held_out": false,
+     "log10_err": -0.1946,
+     "anchor": false
+    },
+    {
+     "x": 64,
+     "pred": 0.013419488384128618,
+     "regret": 0.05648,
+     "outside": false,
+     "held_out": false,
+     "log10_err": -0.5744,
+     "anchor": false
+    },
+    {
+     "x": 2,
+     "pred": 0.019230255135721307,
+     "regret": 0.08512,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.3678,
+     "anchor": false
+    },
+    {
+     "x": 4,
+     "pred": 0.015404778127589468,
+     "regret": 0.02562,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.1586,
+     "anchor": false
+    },
+    {
+     "x": 8,
+     "pred": 0.012340303728963383,
+     "regret": 0.00083,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.0,
+     "anchor": true
+    },
+    {
+     "x": 16,
+     "pred": 0.009885445597579454,
+     "regret": 0.04244,
+     "outside": false,
+     "held_out": false,
+     "log10_err": -0.1897,
+     "anchor": false
+    },
+    {
+     "x": 32,
+     "pred": 0.007918932694771843,
+     "regret": 0.07619,
+     "outside": false,
+     "held_out": false,
+     "log10_err": -0.2832,
+     "anchor": false
+    },
+    {
+     "x": 64,
+     "pred": 0.006343618444441336,
+     "regret": 0.0983,
+     "outside": true,
+     "held_out": false,
+     "log10_err": -0.4647,
+     "anchor": false
+    },
+    {
+     "x": 2,
+     "pred": 0.014195018341985817,
+     "regret": 0.18242,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.5649,
+     "anchor": false
+    },
+    {
+     "x": 4,
+     "pred": 0.011371201605597016,
+     "regret": 0.13276,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.2294,
+     "anchor": false
+    },
+    {
+     "x": 8,
+     "pred": 0.009109127078242516,
+     "regret": 0.00235,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.0,
+     "anchor": true
+    },
+    {
+     "x": 16,
+     "pred": 0.007297047313516045,
+     "regret": 0.00242,
+     "outside": false,
+     "held_out": false,
+     "log10_err": -0.024,
+     "anchor": false
+    },
+    {
+     "x": 32,
+     "pred": 0.005845444798203979,
+     "regret": 0.02527,
+     "outside": false,
+     "held_out": false,
+     "log10_err": -0.1611,
+     "anchor": false
+    },
+    {
+     "x": 64,
+     "pred": 0.004682609748954155,
+     "regret": 0.07721,
+     "outside": false,
+     "held_out": false,
+     "log10_err": -0.386,
+     "anchor": false
+    },
+    {
+     "x": 4,
+     "pred": 0.039940547395503186,
+     "regret": 0.05455,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.2297,
+     "anchor": false
+    },
+    {
+     "x": 8,
+     "pred": 0.03199516941297824,
+     "regret": 0.00204,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.0,
+     "anchor": true
+    },
+    {
+     "x": 16,
+     "pred": 0.0256303664451137,
+     "regret": 0.03972,
+     "outside": false,
+     "held_out": false,
+     "log10_err": -0.2132,
+     "anchor": false
+    },
+    {
+     "x": 32,
+     "pred": 0.02053171451076439,
+     "regret": 0.09538,
+     "outside": false,
+     "held_out": false,
+     "log10_err": -0.435,
+     "anchor": false
+    },
+    {
+     "x": 64,
+     "pred": 0.016447338029843096,
+     "regret": 0.11371,
+     "outside": false,
+     "held_out": false,
+     "log10_err": -0.6248,
+     "anchor": false
+    },
+    {
+     "x": 4,
+     "pred": 0.02869536726135276,
+     "regret": 0.04329,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.1606,
+     "anchor": false
+    },
+    {
+     "x": 8,
+     "pred": 0.022986994339441104,
+     "regret": 0.00359,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.0,
+     "anchor": true
+    },
+    {
+     "x": 16,
+     "pred": 0.01841418874164942,
+     "regret": 0.03359,
+     "outside": false,
+     "held_out": false,
+     "log10_err": -0.1854,
+     "anchor": false
+    },
+    {
+     "x": 64,
+     "pred": 0.011816623356822067,
+     "regret": 0.15842,
+     "outside": false,
+     "held_out": false,
+     "log10_err": -0.5498,
+     "anchor": false
+    },
+    {
+     "x": 4,
+     "pred": 0.017531945673644394,
+     "regret": 0.0283,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.1761,
+     "anchor": false
+    },
+    {
+     "x": 8,
+     "pred": 0.014044313574694219,
+     "regret": 0.00364,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.0,
+     "anchor": true
+    },
+    {
+     "x": 16,
+     "pred": 0.011250476556110566,
+     "regret": 0.03933,
+     "outside": false,
+     "held_out": false,
+     "log10_err": -0.1803,
+     "anchor": false
+    }
+   ],
+   "mean": 0.06819,
+   "mean_heldout": null,
+   "n_outside": 2,
+   "by_x": {
+    "2": {
+     "regret": 0.13271,
+     "outside": false
+    },
+    "4": {
+     "regret": 0.05337,
+     "outside": false
+    },
+    "8": {
+     "regret": 0.00264,
+     "outside": false
+    },
+    "16": {
+     "regret": 0.02735,
+     "outside": false
+    },
+    "32": {
+     "regret": 0.0575,
+     "outside": false
+    },
+    "64": {
+     "regret": 0.09901,
+     "outside": true
+    }
+   }
+  },
+  {
+   "name": "tuned-momentum theory",
+   "cite": "Shulgin et al. 2026",
+   "arxiv": "2603.15958",
+   "ref": "Shulgin, E., von R\u00fctte, D., Zhang, T., Ajroldi, N., Sch\u00f6lkopf, B., and Orvieto, A. Deriving hyperparameter scaling laws via modern optimization theory. arXiv:2603.15958, 2026.",
+   "about": "the same theory with momentum tuned: lr \u221d b T^-3/4, which at a fixed step count is batch^0.25",
+   "predict": "A*(x/x0)**0.25",
+   "per_sweep": [
+    {
+     "x": 2,
+     "pred": 0.0068703082587921105,
+     "regret": 0.01874,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.09,
+     "anchor": false
+    },
+    {
+     "x": 4,
+     "pred": 0.008170219463617533,
+     "regret": 0.00197,
+     "outside": false,
+     "held_out": false,
+     "log10_err": -0.003,
+     "anchor": false
+    },
+    {
+     "x": 8,
+     "pred": 0.009716083117267686,
+     "regret": 0.00126,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.0,
+     "anchor": true
+    },
+    {
+     "x": 16,
+     "pred": 0.011554435173012549,
+     "regret": 0.0051,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.0153,
+     "anchor": false
+    },
+    {
+     "x": 32,
+     "pred": 0.013740616517584221,
+     "regret": 0.00125,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.0129,
+     "anchor": false
+    },
+    {
+     "x": 64,
+     "pred": 0.016340438927235065,
+     "regret": 0.01822,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.1832,
+     "anchor": false
+    },
+    {
+     "x": 2,
+     "pred": 0.018459067450409452,
+     "regret": 0.0137,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.175,
+     "anchor": false
+    },
+    {
+     "x": 4,
+     "pred": 0.021951654348342054,
+     "regret": 0.01768,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.1246,
+     "anchor": false
+    },
+    {
+     "x": 8,
+     "pred": 0.026105063537128794,
+     "regret": 0.0048,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.0,
+     "anchor": true
+    },
+    {
+     "x": 16,
+     "pred": 0.031044327295951663,
+     "regret": 0.00728,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.111,
+     "anchor": false
+    },
+    {
+     "x": 32,
+     "pred": 0.036918134900818904,
+     "regret": 0.01228,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.1486,
+     "anchor": false
+    },
+    {
+     "x": 64,
+     "pred": 0.04390330869668411,
+     "regret": 0.00218,
+     "outside": false,
+     "held_out": false,
+     "log10_err": -0.0596,
+     "anchor": false
+    },
+    {
+     "x": 2,
+     "pred": 0.008725912448651648,
+     "regret": 0.00561,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.0246,
+     "anchor": false
+    },
+    {
+     "x": 4,
+     "pred": 0.010376917168827354,
+     "regret": 0.00128,
+     "outside": false,
+     "held_out": false,
+     "log10_err": -0.0129,
+     "anchor": false
+    },
+    {
+     "x": 8,
+     "pred": 0.012340303728963383,
+     "regret": 0.00083,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.0,
+     "anchor": true
+    },
+    {
+     "x": 16,
+     "pred": 0.014675176995777865,
+     "regret": 0.00045,
+     "outside": false,
+     "held_out": false,
+     "log10_err": -0.0181,
+     "anchor": false
+    },
+    {
+     "x": 32,
+     "pred": 0.017451824897303295,
+     "regret": 0.00512,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.0599,
+     "anchor": false
+    },
+    {
+     "x": 64,
+     "pred": 0.02075383433765471,
+     "regret": 0.00053,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.05,
+     "anchor": false
+    },
+    {
+     "x": 2,
+     "pred": 0.006441125527715286,
+     "regret": 0.03583,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.2217,
+     "anchor": false
+    },
+    {
+     "x": 4,
+     "pred": 0.007659832306184674,
+     "regret": 0.00679,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.0579,
+     "anchor": false
+    },
+    {
+     "x": 8,
+     "pred": 0.009109127078242516,
+     "regret": 0.00235,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.0,
+     "anchor": true
+    },
+    {
+     "x": 16,
+     "pred": 0.010832638732909948,
+     "regret": 0.01982,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.1476,
+     "anchor": false
+    },
+    {
+     "x": 32,
+     "pred": 0.012882251055430572,
+     "regret": 0.01173,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.182,
+     "anchor": false
+    },
+    {
+     "x": 64,
+     "pred": 0.015319664612369348,
+     "regret": 0.01335,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.1287,
+     "anchor": false
+    },
+    {
+     "x": 4,
+     "pred": 0.026904623264808695,
+     "regret": 0.00412,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.0581,
+     "anchor": false
+    },
+    {
+     "x": 8,
+     "pred": 0.03199516941297824,
+     "regret": 0.00204,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.0,
+     "anchor": true
+    },
+    {
+     "x": 16,
+     "pred": 0.038048883111631154,
+     "regret": 0.00263,
+     "outside": false,
+     "held_out": false,
+     "log10_err": -0.0417,
+     "anchor": false
+    },
+    {
+     "x": 32,
+     "pred": 0.045248002514258645,
+     "regret": 0.01034,
+     "outside": false,
+     "held_out": false,
+     "log10_err": -0.0918,
+     "anchor": false
+    },
+    {
+     "x": 64,
+     "pred": 0.05380924652961739,
+     "regret": 0.00199,
+     "outside": false,
+     "held_out": false,
+     "log10_err": -0.11,
+     "anchor": false
+    },
+    {
+     "x": 4,
+     "pred": 0.019329681137493452,
+     "regret": 0.00532,
+     "outside": false,
+     "held_out": false,
+     "log10_err": -0.011,
+     "anchor": false
+    },
+    {
+     "x": 8,
+     "pred": 0.022986994339441104,
+     "regret": 0.00359,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.0,
+     "anchor": true
+    },
+    {
+     "x": 16,
+     "pred": 0.027336297220990634,
+     "regret": 0.00266,
+     "outside": false,
+     "held_out": false,
+     "log10_err": -0.0139,
+     "anchor": false
+    },
+    {
+     "x": 64,
+     "pred": 0.038659362274986904,
+     "regret": 0.0009,
+     "outside": false,
+     "held_out": false,
+     "log10_err": -0.0351,
+     "anchor": false
+    },
+    {
+     "x": 4,
+     "pred": 0.011809812939659449,
+     "regret": 0.00571,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.0045,
+     "anchor": false
+    },
+    {
+     "x": 8,
+     "pred": 0.014044313574694219,
+     "regret": 0.00364,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.0,
+     "anchor": true
+    },
+    {
+     "x": 16,
+     "pred": 0.016701597628355665,
+     "regret": 0.00141,
+     "outside": false,
+     "held_out": false,
+     "log10_err": -0.0087,
+     "anchor": false
+    }
+   ],
+   "mean": 0.00807,
+   "mean_heldout": null,
+   "n_outside": 0,
+   "by_x": {
+    "2": {
+     "regret": 0.01847,
+     "outside": false
+    },
+    "4": {
+     "regret": 0.00612,
+     "outside": false
+    },
+    "8": {
+     "regret": 0.00264,
+     "outside": false
+    },
+    "16": {
+     "regret": 0.00562,
+     "outside": false
+    },
+    "32": {
+     "regret": 0.00814,
+     "outside": false
+    },
+    "64": {
+     "regret": 0.00619,
+     "outside": false
+    }
+   }
+  },
+  {
+   "name": "fitted power law: best \u221d batch^0.27",
+   "cite": "this paper",
+   "predict": "A * (x / x0) ** 0.26988292461536983",
+   "fitted": true,
+   "per_sweep": [
+    {
+     "x": 2,
+     "pred": 0.006683523972399297,
+     "regret": 0.01663,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.078,
+     "anchor": false
+    },
+    {
+     "x": 4,
+     "pred": 0.008058391553658997,
+     "regret": 0.00164,
+     "outside": false,
+     "held_out": false,
+     "log10_err": -0.009,
+     "anchor": false
+    },
+    {
+     "x": 8,
+     "pred": 0.009716083117267686,
+     "regret": 0.00126,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.0,
+     "anchor": true
+    },
+    {
+     "x": 16,
+     "pred": 0.011714778378917292,
+     "regret": 0.00587,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.0213,
+     "anchor": false
+    },
+    {
+     "x": 32,
+     "pred": 0.014124625202438673,
+     "regret": 0.00077,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.0249,
+     "anchor": false
+    },
+    {
+     "x": 64,
+     "pred": 0.017030201567313344,
+     "regret": 0.01912,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.2012,
+     "anchor": false
+    },
+    {
+     "x": 2,
+     "pred": 0.017957217517142014,
+     "regret": 0.01217,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.163,
+     "anchor": false
+    },
+    {
+     "x": 4,
+     "pred": 0.021651196369601253,
+     "regret": 0.01563,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.1186,
+     "anchor": false
+    },
+    {
+     "x": 8,
+     "pred": 0.026105063537128794,
+     "regret": 0.0048,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.0,
+     "anchor": true
+    },
+    {
+     "x": 16,
+     "pred": 0.03147513562965675,
+     "regret": 0.00845,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.117,
+     "anchor": false
+    },
+    {
+     "x": 32,
+     "pred": 0.03794988514378655,
+     "regret": 0.01366,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.1606,
+     "anchor": false
+    },
+    {
+     "x": 64,
+     "pred": 0.04575655524958565,
+     "regret": 0.00183,
+     "outside": false,
+     "held_out": false,
+     "log10_err": -0.0416,
+     "anchor": false
+    },
+    {
+     "x": 2,
+     "pred": 0.00848867952278376,
+     "regret": 0.00456,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.0126,
+     "anchor": false
+    },
+    {
+     "x": 4,
+     "pred": 0.010234885615823147,
+     "regret": 0.0024,
+     "outside": false,
+     "held_out": false,
+     "log10_err": -0.0189,
+     "anchor": false
+    },
+    {
+     "x": 8,
+     "pred": 0.012340303728963383,
+     "regret": 0.00083,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.0,
+     "anchor": true
+    },
+    {
+     "x": 16,
+     "pred": 0.014878827359598206,
+     "regret": 0.00042,
+     "outside": false,
+     "held_out": false,
+     "log10_err": -0.0121,
+     "anchor": false
+    },
+    {
+     "x": 32,
+     "pred": 0.017939550634976518,
+     "regret": 0.00596,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.0719,
+     "anchor": false
+    },
+    {
+     "x": 64,
+     "pred": 0.021629895233462617,
+     "regret": 0.00538,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.068,
+     "anchor": false
+    },
+    {
+     "x": 2,
+     "pred": 0.00626600950817989,
+     "regret": 0.03455,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.2098,
+     "anchor": false
+    },
+    {
+     "x": 4,
+     "pred": 0.007554990197444766,
+     "regret": 0.00134,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.0519,
+     "anchor": false
+    },
+    {
+     "x": 8,
+     "pred": 0.009109127078242516,
+     "regret": 0.00235,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.0,
+     "anchor": true
+    },
+    {
+     "x": 16,
+     "pred": 0.010982965425373428,
+     "regret": 0.02,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.1536,
+     "anchor": false
+    },
+    {
+     "x": 32,
+     "pred": 0.013242271021014367,
+     "regret": 0.01253,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.194,
+     "anchor": false
+    },
+    {
+     "x": 64,
+     "pred": 0.01596633832506439,
+     "regret": 0.02112,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.1467,
+     "anchor": false
+    },
+    {
+     "x": 4,
+     "pred": 0.02653637271764491,
+     "regret": 0.0039,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.0521,
+     "anchor": false
+    },
+    {
+     "x": 8,
+     "pred": 0.03199516941297824,
+     "regret": 0.00204,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.0,
+     "anchor": true
+    },
+    {
+     "x": 16,
+     "pred": 0.03857689506616299,
+     "regret": 0.00205,
+     "outside": false,
+     "held_out": false,
+     "log10_err": -0.0357,
+     "anchor": false
+    },
+    {
+     "x": 32,
+     "pred": 0.046512547370419606,
+     "regret": 0.00908,
+     "outside": false,
+     "held_out": false,
+     "log10_err": -0.0798,
+     "anchor": false
+    },
+    {
+     "x": 64,
+     "pred": 0.05608064254977143,
+     "regret": 0.0015,
+     "outside": false,
+     "held_out": false,
+     "log10_err": -0.092,
+     "anchor": false
+    },
+    {
+     "x": 4,
+     "pred": 0.019065110785204075,
+     "regret": 0.00642,
+     "outside": false,
+     "held_out": false,
+     "log10_err": -0.017,
+     "anchor": false
+    },
+    {
+     "x": 8,
+     "pred": 0.022986994339441104,
+     "regret": 0.00359,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.0,
+     "anchor": true
+    },
+    {
+     "x": 16,
+     "pred": 0.02771564848034222,
+     "regret": 0.00201,
+     "outside": false,
+     "held_out": false,
+     "log10_err": -0.0079,
+     "anchor": false
+    },
+    {
+     "x": 64,
+     "pred": 0.040291251351240114,
+     "regret": 0.0001,
+     "outside": false,
+     "held_out": false,
+     "log10_err": -0.0171,
+     "anchor": false
+    },
+    {
+     "x": 4,
+     "pred": 0.011648168971107027,
+     "regret": 0.00501,
+     "outside": false,
+     "held_out": false,
+     "log10_err": -0.0015,
+     "anchor": false
+    },
+    {
+     "x": 8,
+     "pred": 0.014044313574694219,
+     "regret": 0.00364,
+     "outside": false,
+     "held_out": false,
+     "log10_err": 0.0,
+     "anchor": true
+    },
+    {
+     "x": 16,
+     "pred": 0.016933369036249018,
+     "regret": 0.00157,
+     "outside": false,
+     "held_out": false,
+     "log10_err": -0.0027,
+     "anchor": false
+    }
+   ],
+   "mean": 0.00813,
+   "mean_heldout": null,
+   "n_outside": 0,
+   "by_x": {
+    "2": {
+     "regret": 0.01698,
+     "outside": false
+    },
+    "4": {
+     "regret": 0.00519,
+     "outside": false
+    },
+    "8": {
+     "regret": 0.00264,
+     "outside": false
+    },
+    "16": {
+     "regret": 0.00577,
+     "outside": false
+    },
+    "32": {
+     "regret": 0.0084,
+     "outside": false
+    },
+    "64": {
+     "regret": 0.00818,
+     "outside": false
+    }
+   }
+  }
+ ],
+ "best_rule": "tuned-momentum theory"
+}
